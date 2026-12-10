@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>מגדיר וחידון צוללנים – דגי הים התיכון</title>
-  <meta name="description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 32 מינים, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
+  <meta name="description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 42 מינים, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
   <meta name="theme-color" content="#051524" />
   <link rel="canonical" href="https://yardenrimon.github.io/med-fish-quiz/" />
 
@@ -21,7 +21,7 @@
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="זיהוי דגי הים התיכון" />
   <meta property="og:title" content="מגדיר וחידון צוללנים – דגי הים התיכון" />
-  <meta property="og:description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 32 מינים, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
+  <meta property="og:description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 42 מינים, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
   <meta property="og:url" content="https://yardenrimon.github.io/med-fish-quiz/" />
   <meta property="og:image" content="https://yardenrimon.github.io/med-fish-quiz/og-image.png" />
   <meta property="og:image:type" content="image/png" />
@@ -89,6 +89,7 @@
       object-fit: cover;
       display: block;
     }
+    .fish-img-wrap img.species-photo { object-fit: contain; }
     .fade-in {
       animation: fadeIn 0.22s ease-out;
     }
@@ -139,7 +140,7 @@
       <div class="flex items-center gap-2">
         <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 text-xs font-medium" title="דגים שסומנו כנשלטים">
           <i data-lucide="award" class="w-3.5 h-3.5 text-emerald-400"></i>
-          <span id="mastery-counter">0/32 נשלטים</span>
+          <span id="mastery-counter">נשלטים</span>
         </div>
         <button id="btn-open-feedback" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/30 text-sky-100 flex items-center gap-1.5 transition" title="דווח על טעות או הצע שיפור">
           <i data-lucide="message-square-plus" class="w-3.5 h-3.5 text-cyan-300"></i>
@@ -161,10 +162,10 @@
       <!-- Quiz Toolbar -->
       <div class="glass-panel rounded-2xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-1.5" id="quiz-filter-bar">
-          <button type="button" data-qfilter="all" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">הכל (26)</button>
-          <button type="button" data-qfilter="targets" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">דגי מטרה (16)</button>
-          <button type="button" data-qfilter="danger" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">ארסיים ומסוכנים (7)</button>
-          <button type="button" data-qfilter="groupers" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">דקרים ומוגנים (5)</button>
+          <button type="button" data-qfilter="all" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">הכל</button>
+          <button type="button" data-qfilter="targets" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">דגי מטרה</button>
+          <button type="button" data-qfilter="danger" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">ארסיים ומסוכנים</button>
+          <button type="button" data-qfilter="groupers" class="qfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">דקרים ומוגנים</button>
         </div>
 
         <div class="flex items-center gap-2">
@@ -371,7 +372,7 @@
         </div>
         <div class="flex flex-wrap items-center gap-1.5" id="guide-filter-bar">
           <button type="button" data-gfilter="all" class="gfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">הכל</button>
-          <button type="button" data-gfilter="legal" class="gfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">מותר בדיג</button>
+          <button type="button" data-gfilter="legal" class="gfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">דגי מטרה</button>
           <button type="button" data-gfilter="venomous" class="gfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">ארסי (זהירות)</button>
           <button type="button" data-gfilter="toxic" class="gfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">רעיל קטלני</button>
           <button type="button" data-gfilter="protected" class="gfilter-btn px-3 py-1.5 rounded-xl text-xs font-semibold transition">מוגן (אסור!)</button>
@@ -388,14 +389,17 @@
         </div>
         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-sky-100/85 leading-relaxed">
           <li>• <strong>מדידת אורך מינימום:</strong> נמדד בשכיבה מקצה הפה עד קצה הזנב. דג קצר מהמותר חובה לשחרר מיד.</li>
-          <li>• <strong>דגים מוגנים:</strong> דקר אלכסנדרוני (לוקוס חפש / חאפש – ממאי 2021), כל הכרישים והבטאים (חתולי ים, גיטרנים) וצבי ים אסורים לחלוטין.</li>
-          <li>• <strong>מכסה יומית (דיג ספורטיבי):</strong> עד 5 ק״ג ליום או עד 2 דגים גדולים (גם אם משקלם מעל 5 ק״ג). <strong>זהרון הדור</strong> פטור ממכסה.</li>
-          <li>• <strong>שמורות טבע ועונת רבייה:</strong> אסור לדוג בשמורות ימיות ובתקופת השבתת הדיג בעונת הרבייה — <strong>במאי</strong> הגבלות ממוקדות (דקרים, מוסר, ספרוסים, חדאד ועוד); <strong>ביוני</strong> השבתה רחבה למעט חריגים כגון פלמידה, אראס וזהרון. יש לוודא מדי שנה מול הודעות אגף הדיג.</li>
+          <li>• <strong>דגים מוגנים:</strong> דקר אלכסנדרוני (לוקוס חפש / חאפש), התוכינוניים, השפתוניים, המורניים, כל הכרישים והבטאים (חתולי ים, גיטרנים) וצבי ים אסורים לחלוטין.</li>
+          <li>• <strong>מכסה יומית (דיג ספורטיבי):</strong> עד 5 ק״ג ליום או עד 2 דגים גדולים (שמשקל כל אחד מהם עשוי לעלות על 5 ק״ג), לפי החלופה המקלה. חריג לזהרון הדור מופיע בהיתר הרובה לשנת 2026.</li>
+          <li>• <strong>דיג בצלילה חופשית בשנת 2026.</strong> ב־1–31 במאי חל היתר מותנה לרובה עם חריגים לפי מין. ב־1–30 ביוני ההיתר כלל ארבעה מינים בלבד: סיכן הודי, סיכן משויש, סקומברן זריז וזהרון הדור. איסורי שמורות ומינים מוגנים חלים גם בתקופות היתר.</li>
+          <li>• <strong>חכה מהחוף ב־2026.</strong> חכה מהחוף ללא אמצעי עזר הותרה בתקופות הרבייה והגיוס באזורים המותרים, בכפוף להגנות המינים ולמגבלות הדיג. </li>
+          <li>• <strong>מכמורת.</strong> איסור המכמורת בתקופת הגיוס חל ב־1 ביולי עד 31 באוגוסט 2026.</li>
           <li>• <strong>רישיון ושיטה:</strong> דיג ברובה בצלילה חופשית מותר <strong>בים התיכון בלבד</strong> ומחייב רישיון דיג ספורטיבי בתוקף; דיג עם מיכלי אוויר אסור בחוק.</li>
         </ul>
         <div class="pt-1 flex flex-wrap gap-4 text-xs">
           <a href="https://www.parks.org.il/article/fish-length/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-cyan-200 underline underline-offset-2">טבלת אורכי המינימום – רשות הטבע והגנים</a>
           <a href="https://www.parks.org.il/new/dagim-3/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-cyan-200 underline underline-offset-2">דגים ארסיים ועוקצים – רשות הטבע והגנים</a>
+          <a href="https://www.gov.il/he/pages/fishing_mediterranean_2026" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">הודעת פקיד הדיג לשנת 2026</a>
           <a href="https://www.gov.il/he/pages/fishingregulationsisrael" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-cyan-200 underline underline-offset-2">הגבלות דיג עונתיות – משרד החקלאות</a>
         </div>
       </div>
@@ -427,11 +431,11 @@
         המידע והתמונות בכלי זה מוגשים לצורכי לימוד ותרגול בלבד, ואינם מהווים ייעוץ משפטי, מקצועי או רפואי. תקנות הדיג, אורכי המינימום, עונות הרבייה, שמורות הטבע ורשימת המינים המוגנים מתעדכנים מעת לעת — האחריות לבדיקת התקנות העדכניות מול אגף הדיג ורשות הטבע והגנים, לזיהוי ודאי בשטח ולזהירות מול דגים ארסיים ורעילים חלה על המשתמש בלבד.
       </p>
       <p class="text-[11px] text-sky-300/60">
-        זכויות יוצרים וקרדיטים: כל 32 תמונות הזיהוי הסטנדרטיות נוצרו ב-AI לאחידות ובהירות מרבית. צילומי הצוללנים האותנטיים בגלריה מובאים לשימוש חינוכי לא-מסחרי מתצפיות מאומתות ב-iNaturalist תחת רישיונות Creative Commons (CC-BY / CC-BY-SA / CC-BY-NC / CC0), עם קרדיט לצלם, סוג הרישיון וקישור לתצפית המקורית בכל תמונה.
+        בכרטיסים משולבים איורי זיהוי שנוצרו בבינה מלאכותית ותצלומים מתצפיות iNaturalist. התמונות החדשות הוקטנו לתצוגה. הקרדיט, הרישיון ותצפית המקור מופיעים בכרטיס המין.
       </p>
       <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-sky-400/10 text-[11px] text-sky-300/50">
         <span>פרטיות: סטטיסטיקת שימוש אנונימית בסיסית ללא עוגיות (Cookies). פרטי יצירת קשר משמשים למענה ולשיפור הכלי בלבד.</span>
-        <span class="font-mono text-sky-300/70 shrink-0" dir="ltr">v2.4 • Deployed 21.11.2026</span>
+        <span class="font-mono text-sky-300/70 shrink-0" dir="ltr">v2.5 • 10.12.2026</span>
       </div>
     </div>
   </footer>
@@ -482,6 +486,7 @@
         <div class="flex flex-wrap items-center gap-3">
           <span id="lb-place" class="inline-flex items-center gap-1 text-cyan-300 font-medium"></span>
           <span id="lb-credit" class="text-sky-300/80"></span>
+          <a id="lb-photo-license" target="_blank" rel="noopener noreferrer" class="hidden underline text-cyan-300">פרטי רישיון התצלום</a>
         </div>
         <a id="lb-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden inline-flex items-center gap-1 text-cyan-300 hover:text-cyan-200 underline underline-offset-2">
           <span>תצפית מקורית ב-iNaturalist</span>
@@ -581,6 +586,8 @@
   <!-- Toast Notification -->
   <div id="toast-banner" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-slate-900/95 border border-cyan-400/50 text-cyan-100 text-xs sm:text-sm font-semibold shadow-2xl backdrop-blur-md fade-in"></div>
 
+  <script src="coastal-species.js"></script>
+  <script src="coastal-observations.js"></script>
   <script>
     // הגדרות בעל הכלי לקבלת הערות (מוגן מאחורי Formspree - המייל אינו חשוף בקוד)
     const OWNER_CONFIG = {
@@ -611,8 +618,8 @@
         category: 'targets',
         isGrouper: true,
         status: 'legal',
-        statusLabel: 'מותר בדיג – מינימום 40 ס״מ',
-        minLength: '40 ס״מ ומעלה (במאי–יוני חלות הגבלות עונת רבייה על דקרים)',
+        statusLabel: 'מינימום 40 ס״מ',
+        minLength: "40 ס״מ",
         habitat: 'שוניות סלעיות, מערות ונקיקים. נפוץ בשיטת "חפירות" וליד כניסות למאורות.',
         idMarkers: [
           'גוף רחב וכבד בצבע חום-אדמדם כהה עם כתמים לא אחידים בגוון ירקרק-צהבהב.',
@@ -628,7 +635,7 @@
         id: 'dakar_alexandroni',
         abundance: 'נדיר יחסית (אוכלוסייה מדולדלת)',
         prestige: 'מוגן – אסור בדיג',
-        culinary: 'ערך טבע מוגן בישראל ממאי 2021 – אסור לירות בו, לדוג אותו או לאכול אותו. צפה בו בלבד והמשך הלאה.',
+        culinary: "ערך טבע מוגן בישראל מאז 2021. אסור לדוג אותו.",
         hebrewName: 'דקר אלכסנדרוני',
         commonName: 'לוקוס חפש / חאפש',
         scientificName: 'Epinephelus costae',
@@ -638,7 +645,7 @@
         isGrouper: true,
         status: 'protected',
         statusLabel: 'ערך טבע מוגן – אסור לירות!',
-        minLength: 'אסור בדיג לחלוטין (מוכרז כערך טבע מוגן ממאי 2021)',
+        minLength: "אסור בדיג בכל גודל",
         habitat: 'שולי שוניות סלעיות, קרקעית מעורבת (סלע וחול) ומדרונות ריף.',
         idMarkers: [
           'גוף מוארך וצר יותר מדקר הסלעים, בגוון חום-אפרפר.',
@@ -663,8 +670,8 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג – מינימום 11 ס״מ',
-        minLength: '11 ס״מ ומעלה (ספורטיבית מומלץ לקחת רק פרטים גדולים)',
+        statusLabel: 'מינימום 11 ס״מ',
+        minLength: "11 ס״מ",
         habitat: 'שוניות רדודות, סלעים ונקיקים קרוב לחוף. נפוץ מאוד בחפירות ובמארבים רדודים.',
         idMarkers: [
           'גוף אובלי פחוס בצבע כסוף-אפור עם פסי רוחב אנכיים כהים (לסירוגין כהים ובהירים).',
@@ -689,7 +696,7 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג – מינימום 15 ס״מ',
+        statusLabel: 'מינימום 15 ס״מ',
         minLength: '15 ס״מ ומעלה',
         habitat: 'קרקעית חולית, כרי עשב ים וגבולות ריף סלעי. דג חשדן המתאים למארבים שקטים.',
         idMarkers: [
@@ -715,7 +722,7 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג – מינימום 20 ס״מ',
+        statusLabel: 'מינימום 20 ס״מ',
         minLength: '20 ס״מ ומעלה בים התיכון',
         habitat: 'מים רדודים מעל חול וסלע, לרוב בלהקות. מגיב טוב למארב שקט במים רדודים.',
         idMarkers: [
@@ -741,8 +748,8 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג (ללא אורך מינימום בחוק)',
-        minLength: 'אינו מופיע בטבלת אורכי המינימום (מומלץ ספורטיבית מעל 30 ס״מ)',
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: 'מים רדודים, אזור קצף הגלים וריפים סלעיים. טורף סקרן שמתקרב למארב שקט.',
         idMarkers: [
           'גוף טורפדו כסוף ומלוטש עם גב אפור-כחלחל ובטן לבנה מבריקה.',
@@ -767,8 +774,8 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג (דג מטרה פלגי)',
-        minLength: 'אינו מופיע בטבלת אורכי המינימום (רצוי לירות רק בפרטים בוגרים)',
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: 'מים פתוחים, ריפים עמוקים וצניחות. טורף מהיר וסקרן המגיע למארב בכחול.',
         idMarkers: [
           'פס אלכסוני כהה (חום-ענבר) הנמתח מקצה החרטום, דרך העין ועד העורף.',
@@ -793,7 +800,7 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג – מינימום 20 ס״מ',
+        statusLabel: 'מינימום 20 ס״מ',
         minLength: '20 ס״מ ומעלה (אספירנה מליטה ואספירנה חלקה)',
         habitat: 'מים פתוחים ומעל ריפים, לעתים בלהקות מרחפות בשעות הזריחה והשקיעה.',
         idMarkers: [
@@ -819,7 +826,7 @@
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מותר בדיג – מינימום 30 ס״מ',
+        statusLabel: 'מינימום 30 ס״מ',
         minLength: '30 ס״מ ומעלה',
         habitat: 'מים פתוחים ונקודות עומק (בעיקר קיץ וסתיו). טורף מהיר במיוחד שדורש תגובה מהירה במארב.',
         idMarkers: [
@@ -846,17 +853,17 @@
         isGrouper: false,
         status: 'venomous',
         statusLabel: 'קוצים ארסיים – אכיל בזהירות!',
-        minLength: 'אין הגבלת אורך (מהגר לספסי נפוץ מאוד)',
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: 'להקות מעל סלעים רדודים המכוסים אצות – אוכל עשב נפוץ מאוד בחופי ישראל.',
         idMarkers: [
           'גוף אובלי פחוס בגוון זית-אפור או חום-משויש (משנה גוון להסוואה) עם קווים צהבהבים עדינים.',
           'פה קטן ומחודד ("פה ארנב") המותאם לכרסום אצות.',
           'קוצים חדים וארסיים בסנפיר הגב, בסנפיר השת ובסנפירי הגחון – עקיצה כואבת מאוד!'
         ],
-        lookalike: 'לפעמים צוללנים מתחילים מבלבלים אותו עם סרגוס: לאראס אין כתם שחור בבסיס הזנב, קשקשיו זעירים ועורו חלק, ויש לטפל בו בכפפות ולגזור קוצים.',
-        sourceUrl: 'https://www.parks.org.il/new/dagim-3/',
-        sourceLabel: 'דגים עוקצים וארסיים – רשות הטבע והגנים',
-        distractors: ['sargus', 'denis', 'zeharon']
+        lookalike: "גם סיכן הודי נקרא אראס. לסיכן המשויש זנב ממוזלג וקווים עדינים לאורך הצד, ואילו זנב הסיכן ההודי כמעט ישר.",
+        sourceUrl: "https://mafish.org.il/protecting/tenants/fish/",
+        sourceLabel: "מדריך החצי הכחול",
+        distractors: ['dusky_rabbitfish', 'sargus', 'denis']
       },
       {
         id: 'zeharon',
@@ -872,7 +879,7 @@
         isGrouper: false,
         status: 'venomous',
         statusLabel: 'מין פולש – קוצים ארסיים מאוד!',
-        minLength: 'אין הגבלת אורך ופטור ממכסת ה-5 ק״ג היומית (מותר גם בהשבתת יוני — מין פולש מים סוף)',
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: 'מערות, נקיקים ושוניות סלעיות. לרוב נח במהלך היום בתוך סדקים ולא בורח מהר.',
         idMarkers: [
           'פסי זברה בולטים לסירוגין בחום-אדמדם ולבן לאורך כל הגוף.',
@@ -923,8 +930,8 @@
         category: "targets",
         isGrouper: true,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 40 ס״מ",
-        minLength: "40 ס״מ ומעלה (במאי–יוני חלות הגבלות עונת רבייה על דקרים)",
+        statusLabel: "מינימום 40 ס״מ",
+        minLength: "40 ס״מ",
         habitat: "גבולות ריף וחול, קרקעית חולית-בוצית ושוניות עמוקות יחסית.",
         idMarkers: ["3 פסים אלכסוניים לבנים-בהירים וברורים מאוד על הלחי ומכסה הזימים (סימן הזיהוי המובהק ביותר!).", "גוף אפור-ירקרק בהיר עד חום-זית עם פסי רוחב אנכיים עמומים.", "סנפיר זנב מעוגל; ללא פסי אורך אופקיים כהים וללא כתם זהוב בגב."],
         lookalike: "אל תתבלבל עם דקר אלכסנדרוני (לוקוס חפש – מוגן ואסור בדיג)! לדקר הלבן יש 3 פסים אלכסוניים לבנים על הלחי, ולא פסי אורך כהים לאורך הגוף.",
@@ -946,7 +953,7 @@
         isGrouper: false,
         status: "venomous",
         statusLabel: "ארסי מסוכן – לא לגעת!",
-        minLength: "לא למאכל – מין פולש ארסי",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "קרקעית חולית-סלעית, פתחי מערות וריפים רדודים. צעירים נעים בכדורים צפופים של עשרות–מאות פרטים.",
         idMarkers: ["גוף מוארך כהה (חום-שחור) עם שני פסי אורך לבנים-קרם בולטים לאורך כל הגוף.", "4 זוגות של בינים (שפמים) סביב הפה וזנב דמוי צלופח.", "בגיל צעיר נעה בלהקה כדורית צפופה ומתואמת סמוך לקרקעית."],
         lookalike: "ייחודית מאוד בזכות הפסים הלבנים והשפמים. אל תתקרב ואל תישען על הקרקעית ליד להקת שפמיות!",
@@ -968,7 +975,7 @@
         isGrouper: false,
         status: "venomous",
         statusLabel: "ארסי – קוצים עוקצים בגב!",
-        minLength: "אין אורך מינימום – זהירות מעקיצה!",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "יושב ללא תנועה על סלעים, מדפי ריף וליד מערות, לעיתים בעומק רדוד מאוד.",
         idMarkers: ["ראש גדול, קוצני ורחב עם אונות עור מדובללות סביב הפה והעיניים להסוואה.", "צבע אדמדם-חום או אפור מנומר שנטמע כמעט לחלוטין בסלע.", "סנפיר גב קוצני זקור המכיל בלוטות ארס הגורמות לכאב חד ועז."],
         lookalike: "סכנה קלאסית לצוללן החופשי: הסתכל היטב לפני שאתה מניח יד או ברך על סלע בזמן מארב!",
@@ -990,7 +997,7 @@
         isGrouper: false,
         status: "venomous",
         statusLabel: "ארסי מאוד – עקיצה קשה!",
-        minLength: "אין אורך מינימום – סכנת עקיצה חמורה",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "מתחפר בחול נקי בסמוך לריפים כך שרק העיניים וקוצי הגב השחורים מבצבצים.",
         idMarkers: ["גוף מוארך וצר בצבע חול-זהוב עם פסים אלכסוניים כחלחלים-צהובים.", "סנפיר גב ראשון קצר ושחור פחם – מכיל קוצים ארסיים במיוחד!", "פה נטוי כלפי מעלה ועיניים בולטות בראש הדג."],
         lookalike: "אם נדקרת, הארס רגיש לחום – טבילה במים חמים (ככל שניתן לסבול בלי כווייה) מקלה משמעותית, ויש לפנות לטיפול רפואי.",
@@ -1002,7 +1009,7 @@
         id: "morena",
         abundance: "בינוני–נפוץ (בנקיקים ומערות)",
         prestige: "מסוכן – נשיכה חזקה ומזוהמת",
-        culinary: "אינה ארסית אך בעלת נשיכה עוצמתית עם שיניים חדות הפונות לאחור וסיכון גבוה לזיהום. לא מומלצת לדיג – חשוב להכיר למען בטיחות בנקיקים.",
+        culinary: "המורנה מוגנת בישראל. שמרו מרחק מהפה ומפתח הנקיק.",
         hebrewName: "מורנה ים-תיכונית",
         commonName: "מורנה",
         scientificName: "Muraena helena",
@@ -1010,14 +1017,14 @@
         gallery: [{"src": "images/gallery/morena_1.jpg", "credit": "frahome (CC-BY-NC)", "place": "MPA Capo Rizzuto - Sovereto, KR, Italy", "url": "https://www.inaturalist.org/observations/56686182"}, {"src": "images/gallery/morena_2.jpg", "credit": "Sylvain Le Bris (CC-BY-NC)", "place": "Île du Planier, Marseille, France", "url": "https://www.inaturalist.org/observations/257138483"}, {"src": "images/gallery/morena_3.jpg", "credit": "Falk Viczian Solarboot-Projekte gGmbH (CC-BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, Greece", "url": "https://www.inaturalist.org/observations/255096947"}],
         category: "danger",
         isGrouper: false,
-        status: "venomous",
-        statusLabel: "זהירות – נשיכה חמורה בנקיקים!",
-        minLength: "מומלץ להשאיר בטבע – סכנת נשיכה",
+        status: "protected",
+        statusLabel: "מין מוגן כל השנה • סכנת נשיכה",
+        minLength: "אסור בדיג בכל גודל",
         habitat: "מערות, חורים ונקיקים צרים בריפים סלעיים – בדיוק המקומות שבהם מחפשים לוקוסים.",
         idMarkers: ["גוף נחשי מוארך ושרירי ללא סנפירי חזה, בצבע חום כהה עם כתמים צהובים-זהובים.", "פה פתוח לעיתים קרובות (כדי להזרים מים לזימים) החושף שיניים ארוכות וחדות.", "מציצה מתוך חורים בסלע; אינה תוקפנית אך תנשוך אם תדחוף יד לנקיק או תדחוק אותה."],
         lookalike: "תמיד האר עם פנס ובדוק את הנקיק לפני שמכניסים יד או רובה לשליפת דג.",
-        sourceUrl: "https://www.parks.org.il/new/dagim-3/",
-        sourceLabel: "בעלי חיים ימיים מסוכנים – רשות הטבע והגנים",
+        sourceUrl: "https://www.parks.org.il/article/מורנה-ים-תיכונית/",
+        sourceLabel: "מורנה ים־תיכונית ברשות הטבע והגנים",
         distractors: ["shfamit", "akravnon", "dakar_haslaim"]
       },
       {
@@ -1070,14 +1077,14 @@
         prestige: "יוקרתי מאוד ★ 5/5",
         culinary: "בשר לבן, עדין, נטול קוצים קטנים ומבוקש מאוד במסעדות שף. מצוין לסביצ׳ה/סשימי, צריבה במחבת על העור או אפייה בתנור.",
         hebrewName: "מוסר ים",
-        commonName: "מוסר מלכותי / קורבינה",
+        commonName: "מוסר מלכותי / מוסר",
         scientificName: "Argyrosomus regius",
         image: 'images/hero/musar_yam.jpg',
         gallery: [{"src": "images/gallery/musar_yam_1.jpg", "credit": "jellygelletich (CC-BY-NC)", "place": "Rijeka, HR-PG, HR", "url": "https://www.inaturalist.org/observations/260503308"}],
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 40 ס״מ",
+        statusLabel: "מינימום 40 ס״מ",
         minLength: "40 ס״מ ומעלה",
         habitat: "שולי ריפים חוליים, מים עכורים חלקית, שוברי גלים ושפכי נחלים.",
         idMarkers: ["גוף מוארך, גבוה וחסון בצבע כסוף-ברונזה עם גב אפרפר-זהוב.", "קו צד בולט מאוד וברור הנמשך עד קצה סנפיר הזנב; פנים הפה לעיתים בגוון צהוב-כתום.", "סנפיר גב שני ארוך מאוד הנמשך כמעט עד הזנב."],
@@ -1091,7 +1098,7 @@
         abundance: "נפוץ מאוד (להקות במים פתוחים ובריף)",
         prestige: "מטרה ספורטיבית ★ 3.5/5",
         culinary: "בשר מוצק ושומני יחסית עם טעם ים עשיר. מעולה על הגריל, מעושן, בטיגון או כטרטר/סביצ׳ה כשהוא טרי מאוד ומדומם מיד.",
-        hebrewName: "צנינון אטלנטי",
+        hebrewName: "צנינית אטלנטית",
         commonName: "טרולוס / טרכון",
         scientificName: "Caranx crysos",
         image: 'images/hero/trulus.jpg',
@@ -1099,14 +1106,14 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 11 ס״מ",
-        minLength: "11 ס״מ ומעלה (ספורטיבית מומלץ פרטים גדולים)",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "שכבת המים הפתוחה, קצוות ריפים ומפגש זרמים; מגיע לעיתים קרובות במארבים בסקרנות.",
         idMarkers: ["גוף דמוי טורפדו פחוס-צדדית בצבע כסוף-ירקרק-כחלחל בגב וכסוף בוהק בבטן.", "סנפירי חזה ארוכים וחרמשיים ונקודה שחורה קטנה בקצה מכסה הזימים.", "שדרת קשקשים קשיחים (Scutes) בולטת בבסיס זנב ממוזלג וצר."],
-        lookalike: "נבדל מאינטיאס בכך שסנפירי החזה שלו ארוכים וחרמשיים ויש לו שדרת קשקשים קשיחה וברורה ליד הזנב.",
-        sourceUrl: "https://www.parks.org.il/article/fish-length/",
-        sourceLabel: "טבלת אורכי המינימום – רשות הטבע והגנים",
-        distractors: ["intias", "gombar", "tunit"]
+        lookalike: "טרכון ים־תיכוני וצנינית אטלנטית נקראים שניהם טרולוס. לטרכון יש לוחיות גם בחלק הקדמי של קו הצד. בטבלת רט״ג הערך לטרכונים מתייחס לסוג Trachurus.",
+        sourceUrl: "https://www.putsker.co.il/צנינית_אטלנטית.html",
+        sourceLabel: "מדריך פוצקר לזיהוי צנינית אטלנטית",
+        distractors: ["med_horse_mackerel", "intias", "gombar"]
       },
       {
         id: "gombar",
@@ -1121,8 +1128,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – זהירות מהשיניים!",
-        minLength: "אין אורך מינימום קבוע (ספורטיבית מומלץ מעל 30 ס״מ)",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "מים פתוחים, שוברי גלים, חופים חוליים ומרדפים אחר להקות בורים וסרדינים.",
         idMarkers: ["גוף שרירי בצבע ירקרק-כחלחל בגב וכסוף בצדדים, עם לסת תחתונה בולטת מעט.", "שורה אחת של שיניים משולשות וחדות כתער – זהירות רבה על האצבעות בהורדה מהחץ!", "כתם שחור קטן בבסיס סנפיר החזה וזנב ממוזלג רחב."],
         lookalike: "יכול להזכיר לברק או טרולוס במים, אך פיו הגדול עם הלסת הבולטת והשיניים החדות מייחדים אותו מיד.",
@@ -1143,8 +1150,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 30 ס״מ",
-        minLength: "30 ס״מ ומעלה",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "מים פתוחים וקצוות ריפים עמוקים; שוחה בלהקות מהירות מאוד שצדות דגיגים.",
         idMarkers: ["גוף עגול ואווירודינמי דמוי טורפדו עם זנב סהרוני קשיח ומהיר.", "דוגמת קווים גליים כהים (מבוך) על החלק האחורי של הגב.", "3 עד 7 נקודות שחורות עגולות מתחת לסנפיר החזה (הסימן המובהק ביותר!)."],
         lookalike: "נבדלת מפלמידה לבנה (סקומברן זריז) בגוף עבה וקצר יותר ובנקודות השחורות הבולטות מתחת לסנפיר החזה.",
@@ -1165,11 +1172,11 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 15 ס״מ",
-        minLength: "15 ס״מ ומעלה (ספורטיבית מומלץ פרטים גדולים מעל 30 ס״מ)",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "שוניות סלעיות, מדרונות ריף ועומקים בינוניים–עמוקים; חשדן מאוד ודורש מארב שקט.",
         idMarkers: ["גוף גבוה וחזק בגוון כסוף-ורדרד או כחלחל עם נקודות כחולות זעירות ובוהקות על הגב.", "ראש גדול ומשופע עם מצח בולט (בפרטים בוגרים) וניבים חדים בקדמת הפה.", "ללא כתם שחור בבסיס הזנב וללא פס זהב בין העיניים."],
-        lookalike: "אל תבלבל עם פארידה (ספרוס מצוי, Pagrus pagrus) שלה גוון ורוד-אדמדם וקצות זנב לבנות; שינן הניבים בעל מצח מסיבי, ניבים קדמיים בולטים ונקודות כחולות על הגב.",
+        lookalike: "אל תבלבל עם פארידה (ספרוס שווה־קוצים, Pagrus pagrus) שלה גוון ורוד-אדמדם וקצות זנב לבנות; שינן הניבים בעל מצח מסיבי, ניבים קדמיים בולטים ונקודות כחולות על הגב.",
         sourceUrl: "https://www.parks.org.il/article/fish-length/",
         sourceLabel: "טבלת אורכי המינימום – רשות הטבע והגנים",
         distractors: ["denis", "sargus", "sargus_had_af"]
@@ -1187,7 +1194,7 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 11 ס״מ",
+        statusLabel: "מינימום 11 ס״מ",
         minLength: "11 ס״מ ומעלה",
         habitat: "קרקעיות חוליות רדודות וגבולות חול-סלע; מחפש מזון בחול בלהקות קטנות.",
         idMarkers: ["גוף מוארך וכסוף עם 12–14 פסי רוחב אנכיים דקים וכהים המתחלפים באורכם (ארוך-קצר לסירוגין).", "חרטום ארוך ומחודד עם פה תחתון (שפתיים עבות) ועין קטנה הממוקמת גבוה בראש.", "ללא כתם שחור בבסיס הזנב (בניגוד לסרגוס ולאספור!)."],
@@ -1209,8 +1216,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 11 ס״מ",
-        minLength: "11 ס״מ ומעלה (ספורטיבית מומלץ לקחת רק פרטים גדולים)",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "שוניות סלעיות, מערות ושוברי גלים – לרוב באותם אזורים כמו הסרגוס המסורטט.",
         idMarkers: ["גוף גבוה ואובלי עם שקע קל במצח וחרטום בולט, צר ומחודד קדימה כמקור ציפור (ומכאן שמו בערבית: ׳אספור׳ – ציפור).", "גוף כסוף עם 9–11 פסי רוחב כהים, דקים וברורים לאורך כל צידי הגוף.", "טבעת/אוכף שחור רחב ובולט בבסיס הזנב המקיף כמעט את כל שורש הזנב, ושוליים אחוריים כהים בסנפיר הזנב."],
         lookalike: "אל תבלבל עם חדאד/זברה (סרגוס הפסים, Diplodus cervinus) שלו 4–5 פסי רוחב עבים ושחורים במיוחד, ולא עם סרגוס מסורטט שלו חרטום עגול יותר. שימו לב: הכינוי ׳שפיץ׳ בישראל מתייחס בכלל לבומחיט (Hemiramphus far).",
@@ -1231,8 +1238,8 @@
         category: "targets",
         isGrouper: true,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 40 ס״מ",
-        minLength: "40 ס״מ ומעלה (במאי–יוני חלות הגבלות עונת רבייה על דקרים)",
+        statusLabel: "מינימום 40 ס״מ",
+        minLength: "40 ס״מ",
         habitat: "נפוץ מאוד בריפים סלעיים, קירות, שוברי גלים וסביב ספינות טרופות; לרוב שוחה חופשי מעל הריף יותר מדקר הסלעים.",
         idMarkers: [
           "גוף חום-אדמדם עד אפור-כהה מנומר בכתמים בהירים וגליים (נראה לעיתים כהה מאוד במים).",
@@ -1257,8 +1264,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 11 ס״מ",
-        minLength: "11 ס״מ ומעלה (נכלל בהגבלות עונת הרבייה במאי–יוני; מומלץ לקחת רק פרטים גדולים)",
+        statusLabel: "מינימום 11 ס״מ",
+        minLength: "11 ס״מ",
         habitat: "שוניות סלעיות, קירות, מערות ושולי ריפים עמוקים יחסית; חשדן יותר מסרגוס מסורטט.",
         idMarkers: [
           "4–5 פסי רוחב אנכיים עבים, כהים ודרמטיים מאוד על גוף כסוף-זהוב (מראה ׳זברה׳ מובהק!).",
@@ -1275,23 +1282,23 @@
         abundance: "נמוך–בינוני (ריפים עמוקים וגבולות סלע-חול)",
         prestige: "יוקרתי מאוד ★ 5/5",
         culinary: "מהדגים המבוקשים והטעימים בים התיכון – בשר לבן, מתקתק ועסיסי. מצוין בתנור שלם, סשימי/סביצ׳ה ועל הגריל.",
-        hebrewName: "ספרוס מצוי",
-        commonName: "פארידה",
+        hebrewName: "ספרוס שווה־קוצים",
+        commonName: "פארידה / שפרנון שווה קוצים",
         scientificName: "Pagrus pagrus",
         image: 'images/hero/farida.jpg',
-        gallery: [{"src": "images/gallery/farida_med_2.jpg", "credit": "Xavier Rufray (CC-BY-NC)", "place": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, FR", "url": "https://www.inaturalist.org/observations/325583547"}, {"src": "images/gallery/farida_2.jpg", "credit": "rshevy (CC-BY-NC)", "place": "Achziv, Israel", "url": "https://www.inaturalist.org/observations/143732503"}, {"src": "images/gallery/farida_med_3.jpg", "credit": "Lasse R (CC-BY-SA)", "place": "Portugal", "url": "https://www.inaturalist.org/observations/308717727"}],
+        gallery: [{"src": "images/gallery/farida_med_2.jpg", "credit": "Xavier Rufray (CC-BY-NC)", "place": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, FR", "url": "https://www.inaturalist.org/observations/325583547"}, {"src": "images/gallery/farida_med_3.jpg", "credit": "Lasse R (CC-BY-SA)", "place": "Portugal", "url": "https://www.inaturalist.org/observations/308717727"}],
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 15 ס״מ",
-        minLength: "15 ס״מ ומעלה (נכלל בהגבלות ספרוסים בעונת הרבייה במאי–יוני)",
+        statusLabel: "מינימום 15 ס״מ",
+        minLength: "15 ס״מ",
         habitat: "שוניות סלעיות, מדרונות ריף וגבולות חול-סלע בעומקים בינוניים ועמוקים.",
         idMarkers: [
           "גוף גבוה וכסוף-ורדרד עד אדמדם בוהק, לעיתים עם גוון כחלחל-סגול קל באזור הראש.",
           "קצות אונות סנפיר הזנב לבנים ובולטים מאוד – סימן זיהוי קלאסי במים!",
           "ללא פס זהב בין העיניים (בניגוד לדניס) וללא כתם שחור בבסיס הזנב (בניגוד לסרגוס)."
         ],
-        lookalike: "נבדל משינן הניבים / דנטקס (Dentex dentex) בכך שאין לו ניבים קדמיים בולטים וגופו ורוד-אדמדם יותר עם קצות זנב לבנות מובהקות; רבים מתבלבלים וקוראים לדנטקס ׳פארידה׳, אך הפארידה האמיתית היא הספרוס המצוי.",
+        lookalike: "גם ספרוס מצוי מכונה פרידה. חפשו את קצות הזנב הלבנים, והשוו לנקודות הכחולות ולקוצי הגב המוארכים של ספרוס מצוי.",
         sourceUrl: "https://www.parks.org.il/article/fish-length/",
         sourceLabel: "טבלת אורכי המינימום – רשות הטבע והגנים",
         distractors: ["shinan", "denis", "sargus"]
@@ -1309,8 +1316,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 30 ס״מ",
-        minLength: "30 ס״מ ומעלה",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "מים פתוחים וכחולים, לרוב בסמוך לעצמים צפים (מצופים, חבלים, שברי עץ) ובשולי ריפים עמוקים באוגוסט–נובמבר.",
         idMarkers: [
           "צבעים עזים ובלתי ניתנים לטעות: גב כחול-טורקיז מטאלי, צדדים ירוקים-זהובים בוהקים ובטן צהובה.",
@@ -1335,8 +1342,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מינימום 25 ס״מ",
-        minLength: "25 ס״מ ומעלה",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "מים פתוחים, שולי ריפים עמוקים ומרדפים מהירים בלהקות אחר להקות סרדינים בעונות המעבר.",
         idMarkers: [
           "7–11 פסים כהים אלכסוניים ברורים היורדים באלכסון לאורך הגב והצד העליון.",
@@ -1361,8 +1368,8 @@
         category: "targets",
         isGrouper: false,
         status: "legal",
-        statusLabel: "מותר בדיג – מהגר מים סוף",
-        minLength: "אין הגבלת אורך מינימום (מין מהגר לסיפסי מים סוף)",
+        statusLabel: "יש לבדוק תנאי דיג",
+        minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "שוחה בלהקות ממש מתחת לפני המים, מעל ריפים רדודים, מפרצים ושוברי גלים.",
         idMarkers: [
           "לסת תחתונה ארוכה מאוד, ישרה ומחודדת כמו מחט עם קצה אדום-כתום (ה׳שפיץ׳) ולסת עליונה קצרה בהרבה.",
@@ -1373,7 +1380,8 @@
         sourceUrl: "https://www.parks.org.il/article/fish-length/",
         sourceLabel: "רשות הטבע והגנים – מדריך דגי הים התיכון",
         distractors: ["barracuda", "buri", "sargus_had_af"]
-      }
+      },
+      ...COASTAL_SPECIES
     ];
 
     const STORAGE_KEY = 'med_spearfishing_fish_id_v1';
@@ -1514,7 +1522,7 @@
       ['hadad', ['סרגוס הפסים', 'חדאד', 'זברה']],
       ['sargus', ['סרגוס המסורטט', 'סרגוס מסורטט', 'סרגוס']],
       ['denis', ['ספרוס זהוב', 'דניס', 'צ׳יפורה', 'אג׳אג׳']],
-      ['farida', ['ספרוס מצוי', 'הספרוס המצוי', 'פארידה']],
+      ['farida', ['ספרוס שווה־קוצים', 'שפרנון שווה קוצים']],
       ['shinan', ['שינן הניבים', 'דנטקס']],
       ['marmir', ['שישן מסורטט', 'מרמיר', 'מרמור']],
       ['buri', ['קיפון בורי', 'קיפון גדול ראש', 'בורי']],
@@ -1524,7 +1532,7 @@
       ['palamida', ['סקומברן זריז', 'פלמידה לבנה']],
       ['tunit', ['טונית אטלנטית', 'פלמידה שחורה', 'טונה קטנה']],
       ['sarda', ['פלמידה אטלנטית', 'סרדה', 'בוניטו', 'פלמידה']],
-      ['aras', ['סיכן משויש', 'אראס', 'קומוניסט']],
+      ['aras', ['סיכן משויש']],
       ['zeharon', ['זהרון הדור', 'זהרון', 'דג אריה']],
       ['laginon', ['לגינון נודד', 'לגינון', 'אבו נפחא']],
       ['shfamit', ['שפמית ארסית', 'שפמית מפוספסת', 'שפמיות', 'שפמית']],
@@ -1533,11 +1541,12 @@
       ['morena', ['מורנה ים-תיכונית', 'מורנה']],
       ['trigon', ['טריגון מצוי', 'טריגון', 'חתול ים', 'מחבטן']],
       ['gitaran', ['גיטרן מובהק', 'גיטרן']],
-      ['musar_yam', ['מוסר ים', 'מוסר מלכותי', 'קורבינה']],
-      ['trulus', ['צנינון אטלנטי', 'טרולוס', 'טרכון']],
+      ['musar_yam', ['מוסר ים', 'מוסר מלכותי']],
+      ['trulus', ['צנינית אטלנטית', 'צנינון אטלנטי']],
       ['gombar', ['גומבר']],
       ['dorado', ['רעמתן כחול', 'רעמתן כחלחל', 'דוראדו', 'מאהי-מאהי']],
-      ['bumhit', ['בומחיט', 'חצי-מקור']]
+      ['bumhit', ['בומחיט', 'חצי-מקור']],
+      ...COASTAL_SPECIES.map(fish => [fish.id, [fish.hebrewName]])
     ];
 
     const FISH_MENTION_MAP = new Map();
@@ -1596,6 +1605,41 @@
       if (preview) preview.classList.add('hidden');
     }
 
+    const FISHING_NOTICE_2026 = 'https://www.gov.il/he/pages/fishing_mediterranean_2026';
+    const SIZE_TABLE = 'https://www.parks.org.il/article/fish-length/';
+    const PROTECTION_ORDER = 'https://olaw.org.il/takanot/takanot-8302.pdf#page=20';
+    const CLOSED_IN_SPAWNING_2026 = new Set([
+      'Pagrus caeruleostictus', 'Oblada melanurus', 'Lithognathus mormyrus', 'Diplodus cervinus',
+      'Argyrosomus regius', 'Sciaena umbra', 'Umbrina cirrosa'
+    ]);
+    const SPEAR_JUNE_2026 = new Set(['Siganus luridus', 'Siganus rivulatus', 'Scomberomorus commerson', 'Pterois miles']);
+    const MONTH_NAMES = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
+
+    function localPresenceHTML(fish) {
+      const sample = COASTAL_OBSERVATIONS[fish.scientificName];
+      const total = sample?.months.reduce((sum, count) => sum + count, 0) || 0;
+      if (!total) return 'אין מספיק תיעוד חודשי מקומי במאגר לקביעת עונת נוכחות.';
+      const months = MONTH_NAMES.filter((_, i) => sample.months[i] > 0);
+      const when = months.length === 12 ? 'בכל חודשי השנה' : 'בחודשים ' + months.join(', ');
+      const url = 'https://www.inaturalist.org/observations?taxon_id=' + sample.taxon
+        + '&swlat=31.60&nelat=33.09&swlng=34.40&nelng=35.12&quality_grade=research&captive=false&d2=2026-12-10';
+      return `תועד ${when}. <a class="underline text-cyan-300" target="_blank" rel="noopener noreferrer" href="${url}">תצפיות באזור החוף (${total})</a>
+        <small class="block text-sky-200/75">תצפיות iNaturalist מכל השנים עד 10.12.2026. היקף הדיווח משתנה בין החודשים. חודשים חסרים אינם מעידים על היעדרות.</small>`;
+    }
+
+    function fishingPeriod2026(fish) {
+      if (fish.status === 'protected') return 'הדיג אסור כל השנה ובכל שיטה, לרבות חכה ורובה בצלילה חופשית.';
+      if (fish.isGrouper || CLOSED_IN_SPAWNING_2026.has(fish.scientificName)) {
+        return 'המין נכלל ברשימת האיסור בתקופת הרבייה, 1 במאי עד 30 ביוני 2026. האיסור כלל דיג ברובה בצלילה חופשית.';
+      }
+      const may = 'ב־1–31 במאי 2026 ניתן היתר ללא מגבלת עומק לרובה בצלילה חופשית בכפוף לרישיון, למכסה, למקום ולרשימת המינים שבהיתר.';
+      if (SPEAR_JUNE_2026.has(fish.scientificName)) {
+        const quota = fish.scientificName === 'Pterois miles' ? 'ללא מכסה יומית לזהרון הדור' : 'בכפוף למכסה היומית';
+        return `${may} גם ב־1–30 ביוני 2026 מין זה נכלל בהיתר לרובה, ${quota}.`;
+      }
+      return may + ' ב־1–30 ביוני 2026 המין לא נכלל בהיתר לרובה.';
+    }
+
     function buildFishDetailsHTML(fish, showMasteryButton = false) {
       const st = getStatusStyle(fish.status);
       const isMastered = state.mastery[fish.id] === 'mastered';
@@ -1631,10 +1675,11 @@
             <div class="px-3 py-2 rounded-xl bg-sky-950/60 border border-sky-400/20 flex items-center justify-between gap-2">
               <span class="text-xs text-sky-300/85 font-semibold flex items-center gap-1.5">
                 <i data-lucide="bar-chart-2" class="w-3.5 h-3.5 text-cyan-400"></i>
-                <span>שכיחות בים התיכון</span>
+                <span>תפוצה בחופי ישראל</span>
               </span>
               <span class="text-xs font-bold text-white text-left">${fish.abundance}</span>
             </div>
+            ${fish.prestige ? `
             <div class="px-3 py-2 rounded-xl bg-sky-950/60 border border-sky-400/20 flex items-center justify-between gap-2">
               <span class="text-xs text-sky-300/85 font-semibold flex items-center gap-1.5">
                 <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-400"></i>
@@ -1642,6 +1687,7 @@
               </span>
               <span class="text-xs font-bold text-amber-200 text-left">${fish.prestige}</span>
             </div>
+            ` : ''}
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -1659,9 +1705,10 @@
               <div class="p-3 rounded-xl bg-slate-900/65 border border-sky-400/15 space-y-1">
                 <div class="text-xs font-bold text-sky-300 flex items-center gap-1.5">
                   <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
-                  <span>גודל מינימום וחוק</span>
+                  <span>אורך מינימום</span>
                 </div>
                 <p class="text-xs sm:text-sm text-white/90">${linkifyFishMentions(fish.minLength, fish.id)}</p>
+                <a href="${SIZE_TABLE}" class="text-xs underline text-cyan-300" target="_blank" rel="noopener noreferrer">טבלת אורכי המינימום</a>
               </div>
               <div class="p-3 rounded-xl bg-slate-900/65 border border-sky-400/15 space-y-1">
                 <div class="text-xs font-bold text-sky-300 flex items-center gap-1.5">
@@ -1669,6 +1716,8 @@
                   <span>בית גידול והתנהגות</span>
                 </div>
                 <p class="text-xs sm:text-sm text-sky-100/85">${linkifyFishMentions(fish.habitat, fish.id)}</p>
+                <p class="text-xs font-bold text-sky-300 pt-1">חודשי תצפית בחופי ישראל</p>
+                <p class="text-xs sm:text-sm text-sky-100/85">${localPresenceHTML(fish)}</p>
               </div>
             </div>
           </div>
@@ -1677,7 +1726,20 @@
             <strong class="text-amber-300">שימו לב / מבלבלים עם: </strong>${linkifyFishMentions(fish.lookalike, fish.id)}
           </div>
 
+          <section class="p-3 rounded-xl bg-slate-900/65 border border-sky-400/20 space-y-1.5 text-sm">
+            <h4 class="font-bold text-cyan-300">תקופות דיג בים התיכון בישראל · 2026</h4>
+            <p>${fishingPeriod2026(fish)}</p>
+            <p class="text-xs text-sky-100/80">לחכה מהחוף ולשיטות אחרות נקבעו תנאים משלהן. לפני יציאה בדקו את ההודעה לשנת הדיג, את המין ואת האזור.</p>
+            <div class="flex gap-3 flex-wrap text-xs text-cyan-300 underline">
+              <a href="${FISHING_NOTICE_2026}" target="_blank" rel="noopener noreferrer">הודעת אגף הדיג ל־2026</a>
+              <a href="https://www.gov.il/he/pages/fishingregulationsisrael" target="_blank" rel="noopener noreferrer">התקנות לפי שנה ושיטה</a>
+              ${fish.status === 'protected' ? '<a href="https://www.parks.org.il/category/sea-yam/" target="_blank" rel="noopener noreferrer">מינים מוגנים בישראל</a>' : ''}
+              ${['scarus_ghobban','cretan_parrotfish','ornate_wrasse','morena'].includes(fish.id) ? `<a href="${PROTECTION_ORDER}" target="_blank" rel="noopener noreferrer">האכרזה ברשומות, משפחות מוגנות</a>` : ''}
+            </div>
+          </section>
+
           <!-- Culinary Recommendations -->
+          ${fish.culinary ? `
           <div class="p-3 rounded-xl bg-emerald-950/30 border border-emerald-400/25 space-y-1">
             <div class="text-xs font-bold text-emerald-300 flex items-center gap-1.5">
               <i data-lucide="utensils" class="w-3.5 h-3.5"></i>
@@ -1685,6 +1747,8 @@
             </div>
             <p class="text-xs sm:text-sm text-emerald-50/90 leading-relaxed">${linkifyFishMentions(fish.culinary, fish.id)}</p>
           </div>
+
+          ` : ''}
 
           <!-- Authentic Diver Photo Gallery -->
           ${Array.isArray(fish.gallery) && fish.gallery.length ? `
@@ -1722,6 +1786,8 @@
                   <i data-lucide="external-link" class="w-3 h-3"></i>
                 </a>
               ` : ''}
+              ${fish.imagePhotoId ? `<a class="underline text-sky-300" href="https://www.inaturalist.org/photos/${fish.imagePhotoId}" target="_blank" rel="noopener noreferrer">צילום מקורי ותנאי רישיון</a>` : ''}
+              ${fish.extraSourceUrl ? `<a class="underline text-cyan-300" href="${fish.extraSourceUrl}" target="_blank" rel="noopener noreferrer">${fish.extraSourceLabel}</a>` : ''}
               <a href="${fish.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-300/90 hover:text-cyan-200 underline underline-offset-2 inline-flex items-center gap-1">
                 <span>מקור: ${fish.sourceLabel}</span>
                 <i data-lucide="external-link" class="w-3 h-3"></i>
@@ -1956,6 +2022,7 @@
       document.getElementById('quiz-streak').textContent = state.quizStreak;
 
       const img = document.getElementById('quiz-fish-img');
+      img.classList.toggle('species-photo', Boolean(fish.imageCredit));
       img.src = fish.image;
       img.alt = 'דג מהים התיכון לזיהוי';
 
@@ -2229,6 +2296,7 @@
       back.classList.toggle('hidden', !state.fcFlipped);
 
       const img = document.getElementById('fc-img');
+      img.classList.toggle('species-photo', Boolean(fish.imageCredit));
       img.src = fish.image;
       img.alt = 'כרטיסיית דג לזיהוי';
 
@@ -2286,15 +2354,18 @@
       });
     }
 
+    const mentionNames = new Map(FISH_MENTION_ALIASES);
+    function normalizeFishName(name) {
+      return name.toLowerCase().replace(/[-־–]/g, ' ').replace(/\s+/g, ' ').trim();
+    }
+
     function renderGuide() {
       updateGuideFilterUI();
-      const q = state.guideSearch.trim().toLowerCase();
+      const q = normalizeFishName(state.guideSearch);
       const filtered = FISH_DATA.filter(f => {
         const matchesStatus = state.guideFilter === 'all' || f.status === state.guideFilter;
-        const matchesText = !q ||
-          f.hebrewName.toLowerCase().includes(q) ||
-          f.commonName.toLowerCase().includes(q) ||
-          f.scientificName.toLowerCase().includes(q);
+        const names = [f.hebrewName, f.commonName, f.scientificName, ...(f.aliases || []), ...(mentionNames.get(f.id) || [])];
+        const matchesText = !q || names.some(name => normalizeFishName(name).includes(q));
         return matchesStatus && matchesText;
       });
 
@@ -2313,7 +2384,7 @@
         card.className = 'glass-card rounded-2xl overflow-hidden text-right hover:border-sky-400/55 transition flex flex-col shadow-lg group';
         card.innerHTML = `
           <div class="fish-img-wrap">
-            <img src="${fish.image}" alt="${fish.hebrewName}" loading="lazy" class="group-hover:scale-105 transition duration-300" />
+            <img src="${fish.image}" alt="${fish.hebrewName}" loading="lazy" class="${fish.imageCredit ? 'species-photo ' : ''}group-hover:scale-105 transition duration-300" />
             <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold shadow ${st.solid}">${fish.statusLabel}</span>
             ${Array.isArray(fish.gallery) && fish.gallery.length ? `
               <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-950/75 border border-sky-400/30 text-[10px] font-semibold text-sky-100 backdrop-blur-sm">
@@ -2329,7 +2400,7 @@
               <div class="text-[11px] text-sky-300/65 italic mt-0.5">${fish.scientificName}</div>
             </div>
             <div class="flex flex-wrap items-center gap-1.5 pt-1">
-              <span class="px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-400/30 text-amber-200 text-[11px] font-semibold">${fish.prestige}</span>
+              ${fish.prestige ? `<span class="px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-400/30 text-amber-200 text-[11px] font-semibold">${fish.prestige}</span>` : ''}
               <span class="px-2 py-0.5 rounded-md bg-sky-500/15 border border-sky-400/25 text-sky-200 text-[11px]">${fish.abundance.split('(')[0].trim()}</span>
             </div>
             <p class="text-xs text-sky-100/80 line-clamp-2 pt-1.5 border-t border-sky-400/10">${fish.idMarkers[0]}</p>
@@ -2356,7 +2427,7 @@
       const modalBody = document.getElementById('modal-body');
       modalBody.innerHTML = `
         <div class="fish-img-wrap rounded-xl overflow-hidden border border-sky-400/20">
-          <img src="${fish.image}" alt="${fish.hebrewName}" />
+          <img src="${fish.image}" alt="${fish.hebrewName}" class="${fish.imageCredit ? 'species-photo' : ''}" />
         </div>
         ${buildFishDetailsHTML(fish, false)}
       `;
@@ -2399,6 +2470,9 @@
       const placeEl = document.getElementById('lb-place');
       placeEl.textContent = item.place ? `📍 ${item.place}` : '';
       document.getElementById('lb-credit').textContent = item.credit ? `צילום: ${item.credit}` : '';
+      const licenseLink = document.getElementById('lb-photo-license');
+      licenseLink.classList.toggle('hidden', !item.photoId);
+      if (item.photoId) licenseLink.href = 'https://www.inaturalist.org/photos/' + item.photoId;
       const linkEl = document.getElementById('lb-link');
       if (item.url) {
         linkEl.href = item.url;
