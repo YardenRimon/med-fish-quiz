@@ -1943,6 +1943,7 @@
       requestAnimationFrame(() => {
         const target = document.getElementById('quiz-active-container');
         if (target && !target.classList.contains('hidden')) {
+          target.style.scrollMarginTop = `${hdr.offsetHeight + 16}px`;
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         } else {
           window.scrollTo({ top: 0, behavior: 'smooth' });
