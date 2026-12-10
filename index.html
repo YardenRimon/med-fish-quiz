@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>מגדיר וחידון צוללנים – דגי הים התיכון</title>
-  <meta name="description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 42 מינים, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
+  <meta name="description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 42 כרטיסי זיהוי, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
   <meta name="theme-color" content="#051524" />
   <link rel="canonical" href="https://yardenrimon.github.io/med-fish-quiz/" />
 
@@ -21,7 +21,7 @@
   <meta property="og:locale" content="he_IL" />
   <meta property="og:site_name" content="זיהוי דגי הים התיכון" />
   <meta property="og:title" content="מגדיר וחידון צוללנים – דגי הים התיכון" />
-  <meta property="og:description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 42 מינים, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
+  <meta property="og:description" content="מגדיר אינטראקטיבי, כרטיסיות שינון וחידון זיהוי מהיר של דגי הים התיכון לצוללנים חופשיים בישראל – 42 כרטיסי זיהוי, דגשים לזיהוי במים, טורפים ומינים מסוכנים." />
   <meta property="og:url" content="https://yardenrimon.github.io/med-fish-quiz/" />
   <meta property="og:image" content="https://yardenrimon.github.io/med-fish-quiz/og-image.png" />
   <meta property="og:image:type" content="image/png" />
@@ -89,7 +89,18 @@
       object-fit: cover;
       display: block;
     }
-    .fish-img-wrap img.species-photo { object-fit: contain; }
+    .hero-origin {
+      position: absolute;
+      bottom: .5rem;
+      right: .5rem;
+      padding: .15rem .45rem;
+      border-radius: .4rem;
+      background: rgba(2, 15, 25, .78);
+      color: #e0f2fe;
+      font-size: .65rem;
+      line-height: 1.4;
+      pointer-events: none;
+    }
     .fade-in {
       animation: fadeIn 0.22s ease-out;
     }
@@ -204,6 +215,7 @@
           <div class="lg:col-span-7 glass-card rounded-2xl overflow-hidden shadow-xl">
             <div class="fish-img-wrap">
               <img id="quiz-fish-img" src="" alt="תמונת דג לזיהוי" />
+              <span class="hero-origin">הדמיית AI</span>
               <div id="quiz-badge-overlay" class="hidden absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold shadow-lg backdrop-blur-md"></div>
               <div id="quiz-timer-pill" class="hidden absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/80 border border-amber-400/50 text-amber-300 text-xs font-bold tabular-nums">5.0 שנ׳</div>
             </div>
@@ -302,6 +314,7 @@
           <div id="fc-front">
             <div class="fish-img-wrap">
               <img id="fc-img" src="" alt="תמונת דג בכרטיסייה" />
+              <span class="hero-origin">הדמיית AI</span>
               <div id="fc-mastery-badge" class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-bold backdrop-blur-md"></div>
             </div>
             <div class="p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
@@ -379,6 +392,7 @@
         </div>
       </div>
 
+      <p id="guide-name-note" class="hidden text-sm text-sky-100/90" aria-live="polite"></p>
       <div id="guide-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
       <!-- Regulations Quick Reference Strip -->
@@ -431,11 +445,11 @@
         המידע והתמונות בכלי זה מוגשים לצורכי לימוד ותרגול בלבד, ואינם מהווים ייעוץ משפטי, מקצועי או רפואי. תקנות הדיג, אורכי המינימום, עונות הרבייה, שמורות הטבע ורשימת המינים המוגנים מתעדכנים מעת לעת — האחריות לבדיקת התקנות העדכניות מול אגף הדיג ורשות הטבע והגנים, לזיהוי ודאי בשטח ולזהירות מול דגים ארסיים ורעילים חלה על המשתמש בלבד.
       </p>
       <p class="text-[11px] text-sky-300/60">
-        בכרטיסים משולבים איורי זיהוי שנוצרו בבינה מלאכותית ותצלומים מתצפיות iNaturalist. התמונות החדשות הוקטנו לתצוגה. הקרדיט, הרישיון ותצפית המקור מופיעים בכרטיס המין.
+        ההדמיה הראשית בכל כרטיס נוצרה בבינה מלאכותית להמחשת סימני הזיהוי. בגלריה מוצגים תצלומי ייחוס מתצפיות iNaturalist, עם שם הצלם, רישיון וקישור לתצפית.
       </p>
       <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-sky-400/10 text-[11px] text-sky-300/50">
         <span>פרטיות: סטטיסטיקת שימוש אנונימית בסיסית ללא עוגיות (Cookies). פרטי יצירת קשר משמשים למענה ולשיפור הכלי בלבד.</span>
-        <span class="font-mono text-sky-300/70 shrink-0" dir="ltr">v2.5 • 10.12.2026</span>
+        <span class="font-mono text-sky-300/70 shrink-0" dir="ltr">v2.6 • 10.12.2026</span>
       </div>
     </div>
   </footer>
@@ -666,7 +680,7 @@
         commonName: 'סרגוס',
         scientificName: 'Diplodus sargus',
         image: 'images/hero/sargus.jpg',
-        gallery: [{"src": "images/gallery/sargus_1.jpg", "credit": "Donald Davesne (CC-BY)", "place": "Playa Blanca, Las Palmas, Spain", "url": "https://www.inaturalist.org/observations/255705139"}, {"src": "images/gallery/sargus_2.jpg", "credit": "Warren R. Francis (CC-BY-NC)", "place": "Votsalakia Beach, Karpathos, Greece", "url": "https://www.inaturalist.org/observations/263861140"}, {"src": "images/gallery/sargus_3.jpg", "credit": "Bjarne Amstrup (CC-BY-NC)", "place": "Mt Pico, 9950, Portugal", "url": "https://www.inaturalist.org/observations/10009230"}],
+        gallery: [{"src": "images/gallery/sargus_2.jpg", "credit": "Warren R. Francis (CC-BY-NC)", "place": "Votsalakia Beach, Karpathos, Greece", "url": "https://www.inaturalist.org/observations/263861140"}],
         category: 'targets',
         isGrouper: false,
         status: 'legal',
@@ -792,15 +806,16 @@
         abundance: 'נפוץ (במיוחד בקיץ ובסתיו)',
         prestige: 'עממי–בינוני ★ 3/5',
         culinary: 'בשר לבן ויבש יחסית שנוטה להתייבש בבישול ארוך. הכי מתאים לטיגון מהיר בפרוסות, קציצות וקבב דגים או תנור ברוטב עסיסי.',
-        hebrewName: 'אספירנה מליטה / ים-תיכונית',
-        commonName: 'מליטה / ברקודה',
-        scientificName: 'Sphyraena sp.',
+        aliases: ["אספירנה מליטה", "אספירנה ים־תיכונית", "Sphyraena viridensis"],
+        hebrewName: "אספירנות",
+        commonName: "מליטה / ברקודה • כרטיס קבוצתי",
+        scientificName: "Sphyraena spp.",
         image: 'images/hero/barracuda.jpg',
-        gallery: [{"src": "images/gallery/barracuda_1.jpg", "credit": "Falk Viczian Solarboot-Projekte gGmbH (CC-BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, Greece", "url": "https://www.inaturalist.org/observations/134310865"}, {"src": "images/gallery/barracuda_2.jpg", "credit": "Donald Davesne (CC-BY)", "place": "Playa Blanca, Las Palmas, Spain", "url": "https://www.inaturalist.org/observations/255624935"}, {"src": "images/gallery/barracuda_3.jpg", "credit": "keithbroomfield (CC-BY-NC)", "place": "Muleta, 07100 Sóller, Illes Balears, Spain", "url": "https://www.inaturalist.org/observations/194014229"}],
+        gallery: [{"src": "images/gallery/barracuda_1.jpg", "credit": "Falk Viczian Solarboot-Projekte gGmbH (CC-BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, Greece", "url": "https://www.inaturalist.org/observations/134310865", "taxon": "Sphyraena viridensis"}, {"src": "images/gallery/barracuda_2.jpg", "credit": "Donald Davesne (CC-BY)", "place": "Playa Blanca, Las Palmas, Spain", "url": "https://www.inaturalist.org/observations/255624935", "taxon": "Sphyraena viridensis"}, {"src": "images/gallery/barracuda_3.jpg", "credit": "keithbroomfield (CC-BY-NC)", "place": "Muleta, 07100 Sóller, Illes Balears, Spain", "url": "https://www.inaturalist.org/observations/194014229", "taxon": "Sphyraena viridensis"}],
         category: 'targets',
         isGrouper: false,
         status: 'legal',
-        statusLabel: 'מינימום 20 ס״מ',
+        statusLabel: "אורך מינימום לפי מין",
         minLength: '20 ס״מ ומעלה (אספירנה מליטה ואספירנה חלקה)',
         habitat: 'מים פתוחים ומעל ריפים, לעתים בלהקות מרחפות בשעות הזריחה והשקיעה.',
         idMarkers: [
@@ -808,7 +823,7 @@
           'פסי רוחב כהים קצרים בחצי העליון של הגב ושיניים חדות.',
           'תנוחה אופיינית של ריחוף שקט במים הפתוחים לפני זינוק מהיר.'
         ],
-        lookalike: 'צורת ה"מחט" הארוכה והלסת התחתונה הבולטת ייחודיות וקלות לזיהוי מיד – שונה לחלוטין מבורי או מפלמידה.',
+        lookalike: "כרטיס לזיהוי הסוג אספירנה. בתצלומי הייחוס מופיע המין Sphyraena viridensis. לפני בדיקת אורך מינימום יש לזהות את המין המדויק.",
         sourceUrl: 'https://www.parks.org.il/article/fish-length/',
         sourceLabel: 'טבלת אורכי המינימום – רשות הטבע והגנים',
         distractors: ['palamida', 'buri', 'laginon']
@@ -844,6 +859,7 @@
         abundance: 'נפוץ מאוד (מהנפוצים ביותר בחופי ישראל)',
         prestige: 'עממי–אהוב ★ 3/5',
         culinary: 'דג צמחוני טעים מאוד למרות הקוצים הארסיים! גזור את כל הקוצים במספריים ונקה את הבטן מיד (למניעת מרירות) – מעולה בטיגון קריספי או על האש.',
+        aliases: ["ארס"],
         hebrewName: 'סיכן משויש',
         commonName: 'אראס / קומוניסט',
         scientificName: 'Siganus rivulatus',
@@ -896,11 +912,12 @@
         abundance: 'נפוץ (מין פולש מתרבה בחופי הארץ)',
         prestige: 'רעיל קטלני – לא למאכל!',
         culinary: 'אסור לאכילה בשום אופן! מכיל רעלן טטרודוטוקסין קטלני שאינו נהרס בבישול, צלייה או הקפאה.',
-        hebrewName: 'לגינון נודד',
-        commonName: 'אבו נפחא',
-        scientificName: 'Lagocephalus sceleratus / spadiceus',
+        aliases: ["לגינון נודד", "לגינון מוארך", "אבו נפחה"],
+        hebrewName: "לגינון מוארך ולגינון נודד",
+        commonName: "אבו נפחא • כרטיס קבוצתי",
+        scientificName: "Lagocephalus sceleratus / Lagocephalus spadiceus",
         image: 'images/hero/laginon.jpg',
-        gallery: [{"src": "images/gallery/laginon_1.jpg", "credit": "whennaturepauls (CC-BY-NC)", "place": "Akrotiri", "url": "https://www.inaturalist.org/observations/27912760"}],
+        gallery: [{"src": "images/gallery/laginon_1.jpg", "credit": "whennaturepauls (CC-BY-NC)", "place": "Akrotiri", "url": "https://www.inaturalist.org/observations/27912760", "taxon": "Lagocephalus sceleratus"}],
         category: 'danger',
         isGrouper: false,
         status: 'toxic',
@@ -912,9 +929,9 @@
           'פס כסוף רחב ומבריק לאורך הצד התחתון מהלחי עד הזנב, ובטן לבנה.',
           'פה דמוי מקור תוכי חזק (שיניים מאוחות החותכות חוטי דיג ואצבעות) ויכולת להתנפח.'
         ],
-        lookalike: 'סכנה חמורה! הרעלן (טטרודוטוקסין) באיבריו הפנימיים קטלני ואינו נהרס בבישול – אסור לאכול אותו בשום אופן ולהיזהר מנשיכה.',
-        sourceUrl: 'https://he.wikipedia.org/wiki/%D7%9C%D7%92%D7%99%D7%A0%D7%95%D7%9F_%D7%A0%D7%95%D7%93%D7%93',
-        sourceLabel: 'לגינון נודד – מידע על רעילות',
+        lookalike: "אבו נפחא הוא כינוי לכמה מיני נפוחיתיים. לגינון מוארך הוא המין שמופיע בתצלום. הגב המנוקד והפס הכסוף הרחב המתוארים כאן מאפיינים אותו. אין לאכול דג המזוהה כאבו נפחא.",
+        sourceUrl: "https://mafish.org.il/protecting/tenants/fish/",
+        sourceLabel: "מדריך החצי הכחול • לגינון מוארך",
         distractors: ['buri', 'barracuda', 'aras']
       },
       {
@@ -966,11 +983,12 @@
         abundance: "נפוץ (מוסווה מאוד על סלעים)",
         prestige: "ארסי – זהירות באחיזה בסלע",
         culinary: "בשר לבן וטעים במרקי דגים (בויאבז), אך דורש ניקוי זהיר מאוד והסרת כל הקוצים הארסיים בסנפיר הגב ובמכסי הזימים.",
-        hebrewName: "עקרבנון",
-        commonName: "עקרבנון אדום / חום (דג אבן)",
-        scientificName: "Scorpaena scrofa / porcus",
+        aliases: ["עקרבנון"],
+        hebrewName: "עקרבנונים",
+        commonName: "עקרבנון אדום / עקרבנון חום • כרטיס קבוצתי",
+        scientificName: "Scorpaena scrofa / Scorpaena porcus",
         image: 'images/hero/akravnon.jpg',
-        gallery: [{"src": "images/gallery/akravnon_1.jpg", "credit": "Donald Davesne (CC-BY)", "place": "Île Moyade, Marseille, France", "url": "https://www.inaturalist.org/observations/154402892"}, {"src": "images/gallery/akravnon_2.jpg", "credit": "Sylvain Le Bris (CC-BY-NC)", "place": "Saména, Marseille, France", "url": "https://www.inaturalist.org/observations/179727714"}, {"src": "images/gallery/akravnon_3.jpg", "credit": "Xavier Rufray (CC-BY-NC)", "place": "Spain", "url": "https://www.inaturalist.org/observations/175097012"}],
+        gallery: [{"src": "images/gallery/akravnon_1.jpg", "credit": "Donald Davesne (CC-BY)", "place": "Île Moyade, Marseille, France", "url": "https://www.inaturalist.org/observations/154402892", "taxon": "Scorpaena scrofa"}, {"src": "images/gallery/akravnon_2.jpg", "credit": "Sylvain Le Bris (CC-BY-NC)", "place": "Saména, Marseille, France", "url": "https://www.inaturalist.org/observations/179727714", "taxon": "Scorpaena scrofa"}, {"src": "images/gallery/akravnon_3.jpg", "credit": "Xavier Rufray (CC-BY-NC)", "place": "Spain", "url": "https://www.inaturalist.org/observations/175097012", "taxon": "Scorpaena scrofa"}],
         category: "danger",
         isGrouper: false,
         status: "venomous",
@@ -978,7 +996,7 @@
         minLength: "המין אינו נקוב בטבלת אורכי המינימום של רט״ג.",
         habitat: "יושב ללא תנועה על סלעים, מדפי ריף וליד מערות, לעיתים בעומק רדוד מאוד.",
         idMarkers: ["ראש גדול, קוצני ורחב עם אונות עור מדובללות סביב הפה והעיניים להסוואה.", "צבע אדמדם-חום או אפור מנומר שנטמע כמעט לחלוטין בסלע.", "סנפיר גב קוצני זקור המכיל בלוטות ארס הגורמות לכאב חד ועז."],
-        lookalike: "סכנה קלאסית לצוללן החופשי: הסתכל היטב לפני שאתה מניח יד או ברך על סלע בזמן מארב!",
+        lookalike: "עקרבנון אדום ועקרבנון חום הם שני מינים נפרדים. התצלומים בכרטיס מציגים את העקרבנון האדום (Scorpaena scrofa). שניהם מסתווים היטב על סלע, וקוציהם ארסיים.",
         sourceUrl: "https://www.parks.org.il/new/dagim-3/",
         sourceLabel: "דגים ארסיים ועוקצים – רשות הטבע והגנים",
         distractors: ["drakon_yam", "zeharon", "dakar_haslaim"]
@@ -1168,7 +1186,7 @@
         commonName: "דנטקס / שינן",
         scientificName: "Dentex dentex",
         image: 'images/hero/shinan.jpg',
-        gallery: [{"src": "images/gallery/shinan_1.jpg", "credit": "Donald Davesne (CC-BY)", "place": "38712 Los Cancajos, La Palma, Spain", "url": "https://www.inaturalist.org/observations/264126802"}, {"src": "images/gallery/shinan_2.jpg", "credit": "Falk Viczian Solarboot-Projekte gGmbH (CC-BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, GR", "url": "https://www.inaturalist.org/observations/255096946"}],
+        gallery: [{"src": "images/gallery/shinan_2.jpg", "credit": "Falk Viczian Solarboot-Projekte gGmbH (CC-BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, GR", "url": "https://www.inaturalist.org/observations/255096946"}],
         category: "targets",
         isGrouper: false,
         status: "legal",
@@ -1282,6 +1300,7 @@
         abundance: "נמוך–בינוני (ריפים עמוקים וגבולות סלע-חול)",
         prestige: "יוקרתי מאוד ★ 5/5",
         culinary: "מהדגים המבוקשים והטעימים בים התיכון – בשר לבן, מתקתק ועסיסי. מצוין בתנור שלם, סשימי/סביצ׳ה ועל הגריל.",
+        aliases: ["פרידה"],
         hebrewName: "ספרוס שווה־קוצים",
         commonName: "פארידה / שפרנון שווה קוצים",
         scientificName: "Pagrus pagrus",
@@ -1531,7 +1550,7 @@
       ['barracuda', ['אספירנה מליטה', 'אספירנה', 'ברקודה', 'מליטה']],
       ['palamida', ['סקומברן זריז', 'פלמידה לבנה']],
       ['tunit', ['טונית אטלנטית', 'פלמידה שחורה', 'טונה קטנה']],
-      ['sarda', ['פלמידה אטלנטית', 'סרדה', 'בוניטו', 'פלמידה']],
+      ['sarda', ['פלמידה אטלנטית', 'סרדה', 'בוניטו']],
       ['aras', ['סיכן משויש']],
       ['zeharon', ['זהרון הדור', 'זהרון', 'דג אריה']],
       ['laginon', ['לגינון נודד', 'לגינון', 'אבו נפחא']],
@@ -1683,7 +1702,7 @@
             <div class="px-3 py-2 rounded-xl bg-sky-950/60 border border-sky-400/20 flex items-center justify-between gap-2">
               <span class="text-xs text-sky-300/85 font-semibold flex items-center gap-1.5">
                 <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-400"></i>
-                <span>דירוג יוקרה</span>
+                <span>ערך לדייג</span>
               </span>
               <span class="text-xs font-bold text-amber-200 text-left">${fish.prestige}</span>
             </div>
@@ -1756,16 +1775,16 @@
             <div class="flex items-center justify-between gap-2">
               <div class="text-xs font-bold text-cyan-300 flex items-center gap-1.5">
                 <i data-lucide="camera" class="w-3.5 h-3.5"></i>
-                <span>איך זה נראה באמת בצלילה? (צילומי צוללנים)</span>
+                <span>תצלומי ייחוס מהשטח</span>
               </div>
               <span class="text-[11px] text-sky-300/70">לחץ להגדלה</span>
             </div>
             <div class="grid grid-cols-3 gap-2">
               ${fish.gallery.map((g, idx) => `
                 <button type="button" data-gallery-fish="${fish.id}" data-gallery-idx="${idx}" class="group relative rounded-xl overflow-hidden border border-sky-400/20 hover:border-cyan-400/70 bg-slate-950 aspect-[4/3] transition focus:outline-none focus:ring-2 focus:ring-cyan-400">
-                  <img src="${g.src}" alt="${fish.hebrewName} בצלילה ${idx + 1}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+                  <img src="${g.src}" alt="תצלום ייחוס ${idx + 1} של ${g.taxon || fish.hebrewName}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
                   <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-transparent px-1.5 py-1 text-right">
-                    <div class="text-[10px] text-sky-100/95 truncate">${g.place || 'צילום תת-ימי'}</div>
+                    <div class="text-[10px] text-sky-100/95 truncate">${g.place || 'תצלום ייחוס'}</div>
                     <div class="text-[9px] text-sky-300/75 truncate" dir="ltr">${g.credit || ''}</div>
                   </div>
                 </button>
@@ -1780,13 +1799,6 @@
               <span>דווח על טעות / הוסף הערה על דג זה</span>
             </button>
             <div class="flex flex-wrap items-center gap-3">
-              ${fish.imageCredit ? `
-                <a href="${fish.imageUrl || '#'}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-sky-300/75 hover:text-cyan-200 underline underline-offset-2 inline-flex items-center gap-1">
-                  <span>צילום ראשי: ${fish.imageCredit}</span>
-                  <i data-lucide="external-link" class="w-3 h-3"></i>
-                </a>
-              ` : ''}
-              ${fish.imagePhotoId ? `<a class="underline text-sky-300" href="https://www.inaturalist.org/photos/${fish.imagePhotoId}" target="_blank" rel="noopener noreferrer">צילום מקורי ותנאי רישיון</a>` : ''}
               ${fish.extraSourceUrl ? `<a class="underline text-cyan-300" href="${fish.extraSourceUrl}" target="_blank" rel="noopener noreferrer">${fish.extraSourceLabel}</a>` : ''}
               <a href="${fish.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-300/90 hover:text-cyan-200 underline underline-offset-2 inline-flex items-center gap-1">
                 <span>מקור: ${fish.sourceLabel}</span>
@@ -2022,7 +2034,6 @@
       document.getElementById('quiz-streak').textContent = state.quizStreak;
 
       const img = document.getElementById('quiz-fish-img');
-      img.classList.toggle('species-photo', Boolean(fish.imageCredit));
       img.src = fish.image;
       img.alt = 'דג מהים התיכון לזיהוי';
 
@@ -2296,7 +2307,6 @@
       back.classList.toggle('hidden', !state.fcFlipped);
 
       const img = document.getElementById('fc-img');
-      img.classList.toggle('species-photo', Boolean(fish.imageCredit));
       img.src = fish.image;
       img.alt = 'כרטיסיית דג לזיהוי';
 
@@ -2354,6 +2364,15 @@
       });
     }
 
+    // The fishing names below are shared by distinct species in this guide.
+    const sharedNameNotes = [
+      [['תוכי', 'דג תוכי'], 'בשנתון השלל הישראלי ״תוכי״ הוא תוכינון האוכפים. תוכידג כרתי הוא מין אחר באותה משפחה.'],
+      [['אראס', 'ארס', 'קומוניסט'], 'שני הסיכנים מכונים אראס. להודי זנב כמעט ישר ולמשויש זנב ממוזלג.'],
+      [['ברבוניה', 'סולטן'], 'ברבוניה הוא שם שוק לכמה דגים בעלי בינים. השוו את סנפיר הגב הראשון ואת פסי הזנב.'],
+      [['טרולוס', 'טרכון'], 'טרולוס וטרכון משמשים גם לצנינית אטלנטית וגם לטרכון ים־תיכוני. לוחיות קו הצד מבדילות ביניהם.'],
+      [['פרידה', 'פארידה'], 'פרידה הוא שם מסחרי משותף. לספרוס המצוי נקודות כחולות וקוצים מוארכים בגב. לספרוס שווה־קוצים קצות זנב לבנים.'],
+      [['פלמידה'], 'פלמידה לבנה, פלמידה שחורה ופלמידה אטלנטית הם כינויים למינים נפרדים. השוו את פסי הגב ואת הנקודות ליד סנפיר החזה.']
+    ];
     const mentionNames = new Map(FISH_MENTION_ALIASES);
     function normalizeFishName(name) {
       return name.toLowerCase().replace(/[-־–]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -2368,6 +2387,11 @@
         const matchesText = !q || names.some(name => normalizeFishName(name).includes(q));
         return matchesStatus && matchesText;
       });
+
+      const note = document.getElementById('guide-name-note');
+      const match = sharedNameNotes.find(([names]) => names.includes(q));
+      note.textContent = filtered.length && match ? match[1] : '';
+      note.classList.toggle('hidden', !note.textContent);
 
       const grid = document.getElementById('guide-grid');
       grid.innerHTML = '';
@@ -2384,12 +2408,13 @@
         card.className = 'glass-card rounded-2xl overflow-hidden text-right hover:border-sky-400/55 transition flex flex-col shadow-lg group';
         card.innerHTML = `
           <div class="fish-img-wrap">
-            <img src="${fish.image}" alt="${fish.hebrewName}" loading="lazy" class="${fish.imageCredit ? 'species-photo ' : ''}group-hover:scale-105 transition duration-300" />
+            <img src="${fish.image}" alt="${fish.hebrewName}" loading="lazy" class="group-hover:scale-105 transition duration-300" />
+            <span class="hero-origin">הדמיית AI</span>
             <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold shadow ${st.solid}">${fish.statusLabel}</span>
             ${Array.isArray(fish.gallery) && fish.gallery.length ? `
               <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-950/75 border border-sky-400/30 text-[10px] font-semibold text-sky-100 backdrop-blur-sm">
                 <i data-lucide="camera" class="w-3 h-3 text-cyan-300"></i>
-                <span>${fish.gallery.length} בצלילה</span>
+                <span>תצלומים · ${fish.gallery.length}</span>
               </span>
             ` : ''}
           </div>
@@ -2427,7 +2452,8 @@
       const modalBody = document.getElementById('modal-body');
       modalBody.innerHTML = `
         <div class="fish-img-wrap rounded-xl overflow-hidden border border-sky-400/20">
-          <img src="${fish.image}" alt="${fish.hebrewName}" class="${fish.imageCredit ? 'species-photo' : ''}" />
+          <img src="${fish.image}" alt="${fish.hebrewName}" />
+          <span class="hero-origin">הדמיית AI</span>
         </div>
         ${buildFishDetailsHTML(fish, false)}
       `;
@@ -2462,13 +2488,13 @@
       const fish = lightboxState.fish;
       if (!fish || !fish.gallery || !fish.gallery.length) return;
       const item = fish.gallery[lightboxState.idx];
-      document.getElementById('lb-title').textContent = `${fish.hebrewName} — צילום אמיתי מצלילה`;
+      document.getElementById('lb-title').textContent = `${fish.hebrewName} — תצלום ייחוס`;
       document.getElementById('lb-counter').textContent = `${lightboxState.idx + 1} / ${fish.gallery.length}`;
       const img = document.getElementById('lb-img');
       img.src = item.src;
-      img.alt = `${fish.hebrewName} בצלילה`;
+      img.alt = `תצלום ייחוס של ${item.taxon || fish.hebrewName}`;
       const placeEl = document.getElementById('lb-place');
-      placeEl.textContent = item.place ? `📍 ${item.place}` : '';
+      placeEl.textContent = [item.taxon, item.place].filter(Boolean).join(' · ');
       document.getElementById('lb-credit').textContent = item.credit ? `צילום: ${item.credit}` : '';
       const licenseLink = document.getElementById('lb-photo-license');
       licenseLink.classList.toggle('hidden', !item.photoId);

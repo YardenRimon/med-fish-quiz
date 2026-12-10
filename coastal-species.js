@@ -5,25 +5,27 @@ const COASTAL_SPECIES = [
     hebrewName: "תוכינון האוכפים",
     commonName: "תוכי",
     scientificName: "Scarus ghobban",
-    aliases: ["דג תוכי", "תוכינון האוכפים"],
+    aliases: ["דג תוכי"],
     image: "images/hero/scarus_ghobban.jpg",
-    imageCredit: "© Uriel Levy (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/386219470",
-    imagePhotoId: 707124241,
-    gallery: [{"src": "images/gallery/scarus_ghobban.jpg", "credit": "© kostasm (CC BY-NC)", "place": "Haifa, IL", "url": "https://www.inaturalist.org/observations/381283546", "photoId": 697640090}],
+    gallery: [
+      {"src": "images/gallery/scarus_ghobban_reference.jpg", "credit": "© Uriel Levy (CC BY-NC)", "place": "HaZafon, IL", "url": "https://www.inaturalist.org/observations/386219470", "photoId": 707124241},
+      {"src": "images/gallery/scarus_ghobban.jpg", "credit": "© kostasm (CC BY-NC)", "place": "Haifa, IL", "url": "https://www.inaturalist.org/observations/381283546", "photoId": 697640090}
+    ],
     category: "protected",
     status: "protected",
-    abundance: "מהגר מים סוף שתועד מול שקמונה ובשלל הישראלי.",
+    abundance: "מין מהגר (תועד מול שקמונה ובשלל הישראלי)",
     habitat: "שוניות סלעיות. הדג מגרד אצות בעזרת השיניים המאוחות.",
     statusLabel: "מין מוגן כל השנה",
     minLength: "אסור בדיג בכל גודל",
-    idMarkers: ["לוחות שיניים יוצרים מקור קצר וקהה.", "במופע אחד נראים פסים כחלחלים לרוחב גוף בהיר. בבוגרים עשויים לבלוט שוליים כחולים לקשקשים ופסים סביב הפה."],
+    idMarkers: ["במופע אחד נראים פסים כחלחלים לרוחב גוף בהיר. בבוגרים עשויים לבלוט שוליים כחולים לקשקשים ופסים סביב הפה.", "לוחות שיניים יוצרים מקור קצר וקהה."],
     lookalike: "בשנתון השלל הישראלי זהו הדג שנרשם כ״תוכי״. גם לתוכידג כרתי יש מקור. לנקבת המין הכרתי יש אוכף אפור על גוף אדום.",
     sourceUrl: "https://www.gov.il/BlobFolder/reports/fishing_data_in_mediterranean_in_israel_2018_2024/he/fishing_data_in_mediterranean_in_israel_2018_2024_1.pdf#page=8",
     sourceLabel: "שנתון השלל בישראל, עמ׳ 8",
     distractors: ["cretan_parrotfish", "ornate_wrasse", "aras"],
     extraSourceUrl: "https://ciesm.org/atlas_preview/Scarusghobban.php",
-    extraSourceLabel: "אטלס CIESM לזיהוי מינים מהגרים"
+    extraSourceLabel: "אטלס CIESM לזיהוי מינים מהגרים",
+    prestige: "מוגן • לצפייה",
+    culinary: "לתוכינון האוכפים מעמד של מין מוגן בישראל. משאירים אותו במים."
   },
   {
     id: "cretan_parrotfish",
@@ -31,21 +33,23 @@ const COASTAL_SPECIES = [
     commonName: "תוכי ים־תיכוני",
     scientificName: "Sparisoma cretense",
     image: "images/hero/cretan_parrotfish.jpg",
-    imageCredit: "© Rafi Amar (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/109775606",
-    imagePhotoId: 185077152,
-    gallery: [{"src": "images/gallery/cretan_parrotfish.jpg", "credit": "© Golfopolikayak (CC BY)", "place": "87023 Diamante CS, Italia", "url": "https://www.inaturalist.org/observations/312864948", "photoId": 564930970}],
+    gallery: [
+      {"src": "images/gallery/cretan_parrotfish_reference.jpg", "credit": "© Rafi Amar (CC BY-NC)", "place": "נהריה, ישראל", "url": "https://www.inaturalist.org/observations/109775606", "photoId": 185077152},
+      {"src": "images/gallery/cretan_parrotfish.jpg", "credit": "© Golfopolikayak (CC BY)", "place": "87023 Diamante CS, Italia", "url": "https://www.inaturalist.org/observations/312864948", "photoId": 564930970}
+    ],
     category: "protected",
     status: "protected",
-    abundance: "מין מקומי שתועד במים הרדודים מול נהריה.",
+    abundance: "מין מקומי (תועד מול נהריה)",
     habitat: "רועה על סלעים מכוסי אצות.",
     statusLabel: "מין מוגן כל השנה",
     minLength: "אסור בדיג בכל גודל",
-    idMarkers: ["לשני הזוויגים שיניים מאוחות בצורת מקור.", "הנקבה אדומה עם אוכף אפור וצבע צהוב ליד הראש. הזכר הבוגר אפור."],
+    idMarkers: ["הנקבה אדומה עם אוכף אפור וצבע צהוב ליד הראש. הזכר הבוגר אפור.", "לשני הזוויגים שיניים מאוחות בצורת מקור."],
     lookalike: "אצל תוכינון האוכפים עשויים להופיע פסים כחולים. טווסון ים־תיכוני הוא שפתון צבעוני בעל פה מחודד ושיניים נפרדות.",
     sourceUrl: "https://www.parks.org.il/article/תוכידג-כרתי/",
     sourceLabel: "מדריך רשות הטבע והגנים",
-    distractors: ["scarus_ghobban", "ornate_wrasse", "aras"]
+    distractors: ["scarus_ghobban", "ornate_wrasse", "aras"],
+    prestige: "מוגן • לצפייה",
+    culinary: "תוכידג כרתי מוגן בישראל. אסור לדוג אותו למאכל."
   },
   {
     id: "dusky_rabbitfish",
@@ -54,21 +58,23 @@ const COASTAL_SPECIES = [
     scientificName: "Siganus luridus",
     aliases: ["ארס", "ארס כהה"],
     image: "images/hero/dusky_rabbitfish.jpg",
-    imageCredit: "© Falk Viczian Solarboot-Projekte gGmbH (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/107948278",
-    imagePhotoId: 181652738,
-    gallery: [{"src": "images/gallery/dusky_rabbitfish.jpg", "credit": "© Shachar Hizkiya (CC BY-NC)", "place": "נחשולים", "url": "https://www.inaturalist.org/observations/116318795", "photoId": 196455997}],
+    gallery: [
+      {"src": "images/gallery/dusky_rabbitfish_reference.jpg", "credit": "© Falk Viczian Solarboot-Projekte gGmbH (CC BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, Greece", "url": "https://www.inaturalist.org/observations/107948278", "photoId": 181652738},
+      {"src": "images/gallery/dusky_rabbitfish.jpg", "credit": "© Shachar Hizkiya (CC BY-NC)", "place": "נחשולים", "url": "https://www.inaturalist.org/observations/116318795", "photoId": 196455997}
+    ],
     category: "danger",
     status: "venomous",
-    abundance: "מהגר מים סוף הנפוץ בחוף הישראלי.",
+    abundance: "נפוץ בחוף הסלעי (מהגר מים סוף)",
     habitat: "ניזון מאצות מעל קרקעית סלעית, לעיתים לצד סיכן משויש.",
     statusLabel: "קוצים ארסיים",
     minLength: "המין אינו מופיע בטבלת האורכים.",
-    idMarkers: ["שפת הזנב כמעט ישרה. לסיכן משויש זנב ממוזלג.", "הגוף גבוה ופחוס, לרוב חום עד זיתי. הקוצים בגב, בשת ובגחון ארסיים."],
+    idMarkers: ["שפת הזנב כמעט ישרה, בעוד שלסיכן משויש יש זנב ממוזלג.", "הגוף גבוה ופחוס, לרוב חום עד זיתי. הקוצים בגב, בשת ובגחון ארסיים."],
     lookalike: "שני הסיכנים מכונים אראס. צורת הזנב נוחה להבחנה ביניהם גם כשהצבע משתנה.",
     sourceUrl: "https://mafish.org.il/protecting/tenants/fish/",
     sourceLabel: "מגדיר החצי הכחול",
-    distractors: ["aras", "sargus", "ornate_wrasse"]
+    distractors: ["aras", "sargus", "ornate_wrasse"],
+    prestige: "דג מאכל מקומי",
+    culinary: "בדומה לסיכן המשויש, זהו דג מאכל בעל קוצים ארסיים. יש להיזהר מן הקוצים גם לאחר הדיג."
   },
   {
     id: "red_mullet",
@@ -76,23 +82,24 @@ const COASTAL_SPECIES = [
     commonName: "ברבוניה / סולטן אברהים",
     scientificName: "Mullus barbatus",
     image: "images/hero/red_mullet.jpg",
-    imageCredit: "© Julien Renoult (CC BY)",
-    imageUrl: "https://www.inaturalist.org/observations/50422180",
-    imagePhotoId: 80055686,
-    gallery: [],
+    gallery: [
+      {"src": "images/gallery/red_mullet_reference.jpg", "credit": "© Julien Renoult (CC BY)", "place": "Rue du Prévost, 34250 Palavas-les-Flots, France", "url": "https://www.inaturalist.org/observations/50422180", "photoId": 80055686}
+    ],
     category: "targets",
     status: "legal",
-    abundance: "מין מקומי שתועד במחקר על שלל המוליתיים בישראל.",
+    abundance: "מין מקומי (מתועד בשלל המוליתיים בישראל)",
     habitat: "מחפשת חסרי חוליות בקרקעית חולית ובוצית בעזרת הבינים.",
     statusLabel: "מינימום 11 ס״מ",
     minLength: "11 ס״מ",
-    idMarkers: ["שני בינים מתחת לסנטר ומצח תלול.", "סנפיר הגב הראשון בהיר ואחיד. צבע הגוף עשוי להשתנות מאוד."],
+    idMarkers: ["סנפיר הגב הראשון בהיר ואחיד. צבע הגוף עשוי להשתנות מאוד.", "שני בינים מתחת לסנטר ומצח תלול."],
     lookalike: "גם למולית הפסים יש שני בינים, אך בסנפיר הגב הראשון שלה רואים רצועות צבע. כדאי להמתין שהסנפיר ייפרש.",
     sourceUrl: "https://doris.ffessm.fr/Especes/Mullus-surmuletus-Rouget-barbet-de-roche-500",
     sourceLabel: "מגדיר הצלילה DORIS והשוואת המינים",
     distractors: ["striped_mullet", "goldband_goatfish", "marmir"],
     extraSourceUrl: "https://doi.org/10.1111/j.1095-8649.1994.tb01332.x",
-    extraSourceLabel: "מחקר המוליתיים בחופי ישראל"
+    extraSourceLabel: "מחקר המוליתיים בחופי ישראל",
+    prestige: "דג מאכל • ברבוניה",
+    culinary: "נהוג לטגן את המולית בשלמותה. בבחירת דג בשם ״ברבוניה״, בדקו את סנפיר הגב הראשון כדי להבחין בינה לבין מולית הפסים."
   },
   {
     id: "striped_mullet",
@@ -100,13 +107,13 @@ const COASTAL_SPECIES = [
     commonName: "ברבוניה / סולטן ברבוניה",
     scientificName: "Mullus surmuletus",
     image: "images/hero/striped_mullet.jpg",
-    imageCredit: "© Frédéric ANDRE (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/186608494",
-    imagePhotoId: 326147277,
-    gallery: [{"src": "images/gallery/striped_mullet.jpg", "credit": "© Rafi Amar (CC BY-NC)", "place": "קיסריה, ישראל", "url": "https://www.inaturalist.org/observations/109905523", "photoId": 185322861}],
+    gallery: [
+      {"src": "images/gallery/striped_mullet_reference.jpg", "credit": "© Frédéric ANDRE (CC BY-NC)", "place": "Baleares, ES-PM, ES", "url": "https://www.inaturalist.org/observations/186608494", "photoId": 326147277},
+      {"src": "images/gallery/striped_mullet.jpg", "credit": "© Rafi Amar (CC BY-NC)", "place": "קיסריה, ישראל", "url": "https://www.inaturalist.org/observations/109905523", "photoId": 185322861}
+    ],
     category: "targets",
     status: "legal",
-    abundance: "מין ים־תיכוני מקומי שנצפה גם מול קיסריה וחיפה.",
+    abundance: "מין מקומי (תועדה מול קיסריה וחיפה)",
     habitat: "מחטטת בחול ובין סלעים בעזרת שני ביני הסנטר.",
     statusLabel: "מינימום 11 ס״מ",
     minLength: "11 ס״מ",
@@ -116,7 +123,9 @@ const COASTAL_SPECIES = [
     sourceLabel: "מגדיר הצלילה DORIS",
     distractors: ["red_mullet", "goldband_goatfish", "marmir"],
     extraSourceUrl: "https://doi.org/10.1111/j.1095-8649.1994.tb01332.x",
-    extraSourceLabel: "מחקר המוליתיים בחופי ישראל"
+    extraSourceLabel: "מחקר המוליתיים בחופי ישראל",
+    prestige: "דג מאכל • ברבוניה",
+    culinary: "מולית הפסים מתאימה לטיגון שלם או לצלייה. פסי הצבע בסנפיר הגב הראשון מסייעים לזהותה גם אצל מוכר הדגים."
   },
   {
     id: "goldband_goatfish",
@@ -125,13 +134,13 @@ const COASTAL_SPECIES = [
     scientificName: "Upeneus moluccensis",
     aliases: ["אופון זהב פס", "סולטן פס זהב"],
     image: "images/hero/goldband_goatfish.jpg",
-    imageCredit: "© Julien Renoult (CC BY)",
-    imageUrl: "https://www.inaturalist.org/observations/322629458",
-    imagePhotoId: 583678226,
-    gallery: [{"src": "images/gallery/goldband_goatfish.jpg", "credit": "© Julien Renoult (CC BY)", "place": "Kaş/Antalya, Türkiye", "url": "https://www.inaturalist.org/observations/321296909", "photoId": 581040324}],
+    gallery: [
+      {"src": "images/gallery/goldband_goatfish_reference.jpg", "credit": "© Julien Renoult (CC BY)", "place": "Fethiye, Muğla, Türkiye", "url": "https://www.inaturalist.org/observations/322629458", "photoId": 583678226},
+      {"src": "images/gallery/goldband_goatfish.jpg", "credit": "© Julien Renoult (CC BY)", "place": "Kaş/Antalya, Türkiye", "url": "https://www.inaturalist.org/observations/321296909", "photoId": 581040324}
+    ],
     category: "targets",
     status: "legal",
-    abundance: "מין מהגר שהתבסס במזרח הים התיכון ותועד בחופי ישראל.",
+    abundance: "מין מהגר מבוסס (תועד לאורך החוף הישראלי)",
     habitat: "מחפש מזון על קרקעית חולית או בוצית בעזרת ביני הסנטר.",
     statusLabel: "מינימום 11 ס״מ",
     minLength: "11 ס״מ",
@@ -139,7 +148,9 @@ const COASTAL_SPECIES = [
     lookalike: "גם מולית הפסים נושאת קווי אורך. בדקו את דגם הזנב, הניכר היטב במבט מהצד.",
     sourceUrl: "https://ciesm.org/atlas_preview/Upeneusmoluccensis.php",
     sourceLabel: "אטלס CIESM לזיהוי מינים מהגרים",
-    distractors: ["red_mullet", "striped_mullet", "marmir"]
+    distractors: ["red_mullet", "striped_mullet", "marmir"],
+    prestige: "דג מאכל • סולטן",
+    culinary: "מין זה נמכר גם בשם סולטן. בדג שלם אפשר לראות את פס הזהב ואת דגם הפסים באונה העליונה של הזנב."
   },
   {
     id: "med_horse_mackerel",
@@ -147,13 +158,13 @@ const COASTAL_SPECIES = [
     commonName: "טרכון / טרולוס",
     scientificName: "Trachurus mediterraneus",
     image: "images/hero/med_horse_mackerel.jpg",
-    imageCredit: "© Sylvain Le Bris (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/135809444",
-    imagePhotoId: 231687539,
-    gallery: [{"src": "images/gallery/med_horse_mackerel.jpg", "credit": "© Julien Renoult (CC BY)", "place": "Alpes-Maritimes, Provence-Alpes-Côte d'Azur, FR", "url": "https://www.inaturalist.org/observations/330890816", "photoId": 600124932}],
+    gallery: [
+      {"src": "images/gallery/med_horse_mackerel_reference.jpg", "credit": "© Sylvain Le Bris (CC BY-NC)", "place": "Marana, Furiani, France", "url": "https://www.inaturalist.org/observations/135809444", "photoId": 231687539},
+      {"src": "images/gallery/med_horse_mackerel.jpg", "credit": "© Julien Renoult (CC BY)", "place": "Alpes-Maritimes, Provence-Alpes-Côte d'Azur, FR", "url": "https://www.inaturalist.org/observations/330890816", "photoId": 600124932}
+    ],
     category: "targets",
     status: "legal",
-    abundance: "מין מתועד בלהקות ובשלל הרשתות לאורך חופי ישראל.",
+    abundance: "שכיח בלהקות (מתועד בשלל הדיג בישראל)",
     habitat: "דג כסוף של המים הפתוחים, שוחה בלהקות.",
     statusLabel: "מינימום 11 ס״מ",
     minLength: "11 ס״מ",
@@ -161,7 +172,9 @@ const COASTAL_SPECIES = [
     lookalike: "גם צנינית אטלנטית נקראת טרכון. אצלה הלוחיות מרוכזות בחלק הישר האחורי של קו הצד. לזיהוי בין מיני Trachurus כדאי לבדוק מקרוב את קווי הצד.",
     sourceUrl: "https://kotar.cet.ac.il/kotarapp/index/Chapter.aspx?nBookID=18534522&nTocEntryID=18625384",
     sourceLabel: "לקסיקון החי והצומח של ארץ ישראל",
-    distractors: ["trulus", "intias", "gombar"]
+    distractors: ["trulus", "intias", "gombar"],
+    prestige: "דג להקה מסחרי",
+    culinary: "את הטרכון נהוג לצלות או לטגן. בדג שלם אפשר לזהות את לוחיות קו הצד ולהבדילו מצנינית אטלנטית."
   },
   {
     id: "saddled_seabream",
@@ -170,13 +183,13 @@ const COASTAL_SPECIES = [
     scientificName: "Oblada melanurus",
     aliases: ["Oblada melanura", "מנורין"],
     image: "images/hero/saddled_seabream.jpg",
-    imageCredit: "© saraorca (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/329601438",
-    imagePhotoId: 597485139,
-    gallery: [{"src": "images/gallery/saddled_seabream.jpg", "credit": "© Falk Viczian Solarboot-Projekte gGmbH (CC BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, Greece", "url": "https://www.inaturalist.org/observations/105963130", "photoId": 177912883}],
+    gallery: [
+      {"src": "images/gallery/saddled_seabream_reference.jpg", "credit": "© saraorca (CC BY-NC)", "place": "Haifa, Israel", "url": "https://www.inaturalist.org/observations/329601438", "photoId": 597485139},
+      {"src": "images/gallery/saddled_seabream.jpg", "credit": "© Falk Viczian Solarboot-Projekte gGmbH (CC BY-NC)", "place": "Ionian Islands, Peloponnese, Western Greece and the Ionian Islands, Greece", "url": "https://www.inaturalist.org/observations/105963130", "photoId": 177912883}
+    ],
     category: "targets",
     status: "legal",
-    abundance: "מין מקומי של החוף הסלעי הנצפה בלהקות.",
+    abundance: "נפוץ בלהקות מעל סלעים (מתועד בדיג חופי בישראל)",
     habitat: "שוחה מעל הסלעים במים הרדודים. רט״ג מתעדת דיג בחכה מהחוף וברשתות.",
     statusLabel: "מינימום 11 ס״מ",
     minLength: "11 ס״מ",
@@ -184,7 +197,9 @@ const COASTAL_SPECIES = [
     lookalike: "לסרגוס מסורטט כתם סמוך לזנב וגוף גבוה יותר. באובלד בולט המסגור הלבן של הכתם. במסמכי הדיג מופיע הכתיב Oblada melanura.",
     sourceUrl: "https://www.parks.org.il/article/משפחת-הספרוסיים-sparidae/",
     sourceLabel: "משפחת הספרוסיים ברט״ג",
-    distractors: ["sargus", "marmir", "hadad"]
+    distractors: ["sargus", "marmir", "hadad"],
+    prestige: "שלל של דיג חופי",
+    culinary: "האובלד מתאים לצלייה שלמה. לפני דיג יש לבדוק גם את המגבלות העונתיות הספציפיות למין."
   },
   {
     id: "ornate_wrasse",
@@ -192,13 +207,13 @@ const COASTAL_SPECIES = [
     commonName: "טווסון",
     scientificName: "Thalassoma pavo",
     image: "images/hero/ornate_wrasse.jpg",
-    imageCredit: "© Uriel Levy (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/386219474",
-    imagePhotoId: 707128304,
-    gallery: [{"src": "images/gallery/ornate_wrasse.jpg", "credit": "© tim h (CC BY-NC)", "place": "Baleares, ES-PM, ES", "url": "https://www.inaturalist.org/observations/219164610", "photoId": 387891910}],
+    gallery: [
+      {"src": "images/gallery/ornate_wrasse_reference.jpg", "credit": "© Uriel Levy (CC BY-NC)", "place": "HaZafon, IL", "url": "https://www.inaturalist.org/observations/386219474", "photoId": 707128304},
+      {"src": "images/gallery/ornate_wrasse.jpg", "credit": "© tim h (CC BY-NC)", "place": "Baleares, ES-PM, ES", "url": "https://www.inaturalist.org/observations/219164610", "photoId": 387891910}
+    ],
     category: "protected",
     status: "protected",
-    abundance: "שפתון מקומי הנצפה בשוניות החוף ובקרבת מזחים.",
+    abundance: "מצוי בחוף הסלעי (נראה גם ליד מזחים)",
     habitat: "שוחה סמוך לסלעים ולעשבי ים וניזון מחסרי חוליות קטנים.",
     statusLabel: "מין מוגן כל השנה",
     minLength: "אסור בדיג בכל גודל",
@@ -206,28 +221,31 @@ const COASTAL_SPECIES = [
     lookalike: "הצבעים עשויים להזכיר תוכינון האוכפים. לטווסון שיניים נפרדות, ואילו לתוכינונים שיניים מאוחות למקור.",
     sourceUrl: "https://www.parks.org.il/article/טווסון-ים-תיכוני/",
     sourceLabel: "מדריך רשות הטבע והגנים",
-    distractors: ["scarus_ghobban", "cretan_parrotfish", "aras"]
+    distractors: ["scarus_ghobban", "cretan_parrotfish", "aras"],
+    prestige: "מוגן • לצפייה",
+    culinary: "הטווסון שייך למשפחת השפתוניים המוגנת בישראל. משאירים אותו במים."
   },
   {
     id: "bluespotted_seabream",
     hebrewName: "ספרוס מצוי",
     commonName: "פרידה / פארידה",
     scientificName: "Pagrus caeruleostictus",
-    image: "images/gallery/farida_2.jpg",
-    imageCredit: "© rshevy (CC BY-NC)",
-    imageUrl: "https://www.inaturalist.org/observations/143732503",
-    imagePhotoId: 246553632,
-    gallery: [],
+    image: "images/hero/bluespotted_seabream.jpg",
+    gallery: [
+      {"src": "images/gallery/farida_2.jpg", "credit": "© rshevy (CC BY-NC)", "place": "Achziv, Israel", "url": "https://www.inaturalist.org/observations/143732503", "photoId": 246553632}
+    ],
     category: "targets",
     status: "legal",
-    abundance: "מין ים־תיכוני שתועד בקניון אכזיב.",
+    abundance: "מין מקומי (תועד בקניון אכזיב)",
     habitat: "הצעירים על קרקעית חולית והבוגרים במעבר שבין סלע לחול.",
     statusLabel: "מינימום 15 ס״מ",
     minLength: "15 ס״מ (הסוג Pagrus)",
-    idMarkers: ["נקודות כחולות קטנות פזורות על גוף כסוף־ורוד.", "בקידמת סנפיר הגב בולטים כמה קוצים מוארכים."],
+    idMarkers: ["נקודות כחולות קטנות פזורות על הגוף הכסוף־ורוד.", "בקדמת סנפיר הגב בולטים כמה קוצים מוארכים."],
     lookalike: "ספרוס שווה־קוצים נמכר גם הוא כפארידה. בדקו את הנקודות ואת קוצי הגב. בהודעת הדיג ל־2026 נקוב במפורש המין Pagrus caeruleostictus.",
     sourceUrl: "https://www.putsker.co.il/ספרוס_מצוי.html",
     sourceLabel: "מדריך החי והצומח בים התיכון, פוצקר",
-    distractors: ["farida", "shinan", "denis"]
+    distractors: ["farida", "shinan", "denis"],
+    prestige: "דג מאכל • פרידה",
+    culinary: "מתאים לצלייה שלמה. בשם ״פרידה״ נמכרים כמה מינים, ולכן מזהים את המין לפני שבודקים את תנאי הדיג."
   }
 ];
